@@ -43,7 +43,7 @@ X: \(bool) -> X
 
 Notice that when `X` appears twice in the same sentence. Because we use the same symbol, we express that the first `X` is equivalent to the second `X`.
 
-All variables start with an upper character to distinguish them from types and terms, which starts with lower capital. For example, `X` (variable) vs `x` (term).
+All variables start with an upper case to distinguish them from types and terms, which starts with lower case. For example, `X` (variable) vs `x` (term).
 
 In general, a member of a type has the following equivalent forms:
 
