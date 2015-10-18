@@ -53,3 +53,29 @@ and([:] false, [:] false) -> [:] false
 and([:] true, [:] false) -> [:] false
 and([:] true, [:] true) -> [:] false
 ```
+
+Notice that only the first function returns `[:] true`.
+
+Reading this from top to bottom, we can use pattern matching:
+
+```
+and([:] true, [:] true) -> [:] true
+and([:] _, [:] _) -> [:] false
+```
+
+We can also factor out the `[:]` and write:
+
+```
+and [:] (true, true) -> true
+and [:] (_, _) -> false
+```
+
+When including the types, we can omit the name and simply write:
+
+```
+and(bool, bool) -> bool
+[:] (true, true) -> true
+[:] (_, _) -> false
+```
+
+In the next tutorial, we will see how paths becomes a building block for mathematics.
