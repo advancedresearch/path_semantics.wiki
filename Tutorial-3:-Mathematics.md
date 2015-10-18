@@ -1,4 +1,4 @@
-In the previous tutorial you learned that paths can express function bodies.
+In the [previous tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-2:-Paths) you learned that paths can express function bodies.
 
 We can also use paths to express mathematical ideas.
 
@@ -73,4 +73,4 @@ add([even] [:] true, [even] [:] true) -> [even] [:] true
 
 We have expressed a mathematical idea!
 
-In the next tutorial we will expand on this technique to equivalence.
+In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-4:-Equivalence) we will expand on this technique to equivalence.
