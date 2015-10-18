@@ -20,7 +20,7 @@ add [even] [:]
   (false, true) -> false
 ```
 
-We could write all these functions as a computation using `xor` and `!` (not):
+We could write all these functions as a computation using `^` (xor) and `!` (not):
 
 ```
 add [even] [:] (X, Y) -> ( !(X ^ Y) )
