@@ -26,7 +26,9 @@ When we express that `true` has been called, we write `[true] true`.
 
 If I give you `bool`, then you can give me back `[true] true` or `[false] false`.
 
-With other words, there are only two possible "paths".
+With other words, there are only two possible "paths", one is `[true]` and another is `[false]`.
+
+A path is the stuff inside the square brackets!
 
 If I give you `and(bool, bool) -> bool`, what can you give me back?
 
@@ -39,3 +41,15 @@ and([true] true, [false] false) -> [false] false
 and([false] true, [true] true) -> [false] false
 ```
 
+In previous tutorial, you learned that a member of a type can be written `true: bool`.
+
+When the return value of a function leads back to itself, the path is implicitly known from the return value.
+
+This means we can write:
+
+```
+and([:] true, [:] true) -> [:] true
+and([:] false, [:] false) -> [:] false
+and([:] true, [:] false) -> [:] false
+and([:] true, [:] true) -> [:] false
+```
