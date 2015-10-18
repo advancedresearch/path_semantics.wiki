@@ -73,3 +73,4 @@ add([even] [:] true, [even] [:] true) -> [even] [:] true
 
 We have expressed a mathematical idea!
 
+In the next tutorial we will expand on this technique to express equivalence between functions.
