@@ -16,7 +16,7 @@ and(bool, bool) -> bool
 
 In most programming languages you would then add a function body.
 
-In path semantics, a function body is just another function related by paths.
+In path semantics, a function body is a set of others function related to a single function.
 
 So, what is a path?
 
