@@ -23,6 +23,8 @@ false: bool
 
 If I tell you `X: bool` then you know that `X` must be either `true` or `false`.
 
+After all, `true` and `false` are the only functions that take `bool` and return themselves.
+
 Given `true`, it is known that `true` has the form `(bool) -> true`.
 
 We can also write this as:
