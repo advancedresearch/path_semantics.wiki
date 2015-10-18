@@ -35,7 +35,7 @@ which is equal to:
 2: number
 ```
 
-Even there are infinite numbers, we can define that for every number value, a such function exists.
+Even there are infinite numbers, we pretend that for every value, a member function exists.
 
 There are also infinite sums of two numbers, so we just define that these functions exist too!
 
