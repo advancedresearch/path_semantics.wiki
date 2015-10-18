@@ -35,7 +35,7 @@ true: \(bool) -> true
 
 `\` distinguishes the anonymous lambda form from the types.
 
-If I tell you `X: bool` then it is the same as telling:
+If I tell you `X: bool` then it is the same as saying:
 
 ```
 X: \(bool) -> X
