@@ -51,4 +51,4 @@ In general, a member of a type has the following equivalent forms:
 ( X(Y) -> X ) = ( X: \(Y) -> X ) = ( X: Y )
 ```
 
-In the second part we will create paths from one function to another.
+In the [second part](https://github.com/bvssvni/math_notation/wiki/Tutorial-2:-Paths) we will create paths from one function to another.
