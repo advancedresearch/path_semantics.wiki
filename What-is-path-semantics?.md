@@ -4,7 +4,7 @@ Semantics describes what a language means.
 
 This notation is an attempt at constructing a new and more powerful semantics.
 
-Normally mathematics is a combination of formal languages and text describing the theorem proving process. In the later years, new formal languages for assisting with theorem proving has been developed. This meta mathematics can be checked by computers. A computer can also search for proofs between steps, such that the user can concentrate more on the idea to express.
+Normally mathematics is a combination of formal languages and text describing the theorem proving process. In the later years, new formal languages for assisting with theorem proving has been developed. This meta mathematics can be checked by computers. A computer can also search for proofs between steps, such that the user can concentrate more on the idea to express. The use of computer programs restricts the importance of the informal language in mathematics.
 
 The overall motivation of studying semantics is that once all rules are formalized, an implementation can be made in the computer. This makes it possible to "mine the idea space" giving complex semantics from building blocks of simpler semantics. Such studying of semantics is basic research and have no economic short term goals. However, in the long term the discovery of new semantics can have large consequences for the use of computers. Much of the software created for computers are based on sophisticated languages. The semantics of these languages describe what they mean when translated into machine instructions, which is what we care about. Exploring new semantics means new ways of translating meaning into actions.
 
