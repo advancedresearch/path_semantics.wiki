@@ -20,7 +20,7 @@ add [even] [:]
   (false, true) -> false
 ```
 
-Or, we could write this as a computation using `xor` and `!` (not):
+We could write all these functions as a computation using `xor` and `!` (not):
 
 ```
 add [even] [:] (X, Y) -> ( !(X ^ Y) )
@@ -40,4 +40,4 @@ With a function `xor(bool, bool) -> bool`, we can write:
 add [odd] = xor
 ```
 
-Now we have expressed an equivalence between functions.
+Now we have expressed an equivalence between two functions.
