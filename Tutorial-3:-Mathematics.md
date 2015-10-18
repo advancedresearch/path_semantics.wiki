@@ -21,7 +21,25 @@ Then we look at the function that adds two numbers:
 add(number, number) -> number
 ```
 
-Let us try some values:
+In the first tutorial, you learned how types and members of types are related.
+
+So, for example `2` is a member of the type `number`:
+
+```
+2(number) -> 2
+```
+
+which is equal to:
+
+```
+2: number
+```
+
+Even there are infinite numbers, we can define that for every number value, a such function exists.
+
+There are also infinite sums of two numbers, so we just define that these functions exist too!
+
+Let us try some values with `add`:
 
 ```
 add([:] 2, [:] 3) -> [:] 5
@@ -43,9 +61,11 @@ add([even] bool, [even] bool) -> [even] bool
 
 We can also use this trick more than once!
 
-If I give you a number, and can give back `[even] [:] true` or `[even] [:] false`.
+You can replace `bool` with `[:] true` or `[:] false`, right?
 
-So, we can write:
+So, if I give you a number, and can give back `[even] [:] true` or `[even] [:] false`.
+
+We can write:
 
 ```
 add([even] [:] true, [even] [:] true) -> [even] [:] true
