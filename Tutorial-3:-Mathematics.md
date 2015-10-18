@@ -63,7 +63,7 @@ We can also use this trick more than once!
 
 You can replace `bool` with `[:] true` or `[:] false`, right?
 
-So, if I give you a number, and can give back `[even] [:] true` or `[even] [:] false`.
+So, if I give you a number, you can give back `[even] [:] true` or `[even] [:] false`.
 
 We can write:
 
