@@ -23,7 +23,7 @@ add(number, number) -> number
 
 In the first tutorial, you learned how types and members of types are related.
 
-So, for example `2` is a member of the type `number`:
+`2` is a member of the type `number`:
 
 ```
 2(number) -> 2
