@@ -70,6 +70,8 @@ and [:] (true, true) -> true
 and [:] (_, _) -> false
 ```
 
+The `_` character means "all other matches that so far has not matched yet".
+
 When including the types, we can omit the name and simply write:
 
 ```
