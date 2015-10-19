@@ -71,6 +71,12 @@ We can write:
 add([even] [:] true, [even] [:] true) -> [even] [:] true
 ```
 
+Then we can put the `[even] [:]` in front to make it shorter:
+
+```
+add [even] [:] (true, true) -> true
+```
+
 We have expressed a mathematical idea!
 
 In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-4:-Equivalence) we will expand on this technique to equivalence.
