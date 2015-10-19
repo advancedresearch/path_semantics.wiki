@@ -1,4 +1,4 @@
-In the last tutorial you learned that mathematical ideas can be expressed using paths.
+In the [last tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-3:-Mathematics) you learned that mathematical ideas can be expressed using paths.
 
 ```
 Adding two even numbers always results in an even number.
