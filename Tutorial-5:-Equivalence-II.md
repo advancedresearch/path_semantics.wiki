@@ -1,4 +1,4 @@
-In the last tutorial you learned that we can express equivalence:
+In the [last tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-4:-Equivalence-I) you learned that we can express equivalence:
 
 ```
 add [odd] = xor
