@@ -41,3 +41,5 @@ add [odd] = xor
 ```
 
 Now we have expressed an equivalence between two functions.
+
+In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorials-5:-Equivalence-II) we will explore further what equivalence means.
