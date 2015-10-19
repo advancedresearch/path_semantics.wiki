@@ -27,28 +27,4 @@ After all, `true` and `false` are the only functions that take `bool` and return
 
 Given `true`, it is known that `true` has the form `(bool) -> true`.
 
-We can also write this as:
-
-```
-true: \(bool) -> true
-```
-
-`\` distinguishes the anonymous lambda form from the types.
-
-If I tell you `X: bool` then it is the same as saying:
-
-```
-X: \(bool) -> X
-```
-
-Notice that when `X` appears twice in the same sentence. Because we use the same symbol, we express that the first `X` is equivalent to the second `X`.
-
-All variables start with an upper case to distinguish them from types and terms, which starts with lower case. For example, `X` (variable) vs `x` (term).
-
-In general, a member of a type has the following equivalent forms:
-
-```
-( X(Y) -> X ) = ( X: \(Y) -> X ) = ( X: Y )
-```
-
 In the [second part](https://github.com/bvssvni/math_notation/wiki/Tutorial-2:-Paths) we will create paths from one function to another.
