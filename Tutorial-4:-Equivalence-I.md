@@ -1,7 +1,7 @@
 In the [last tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-3:-Mathematics) you learned that mathematical ideas can be expressed using paths.
 
 ```
-Adding two even numbers always results in an even number.
+Adding two even integers always results in an even number.
 ```
 
 can be expressed as:
@@ -26,7 +26,7 @@ We could write all these functions as a computation using `^` (xor) and `!` (not
 add [even] [:] (X, Y) -> ( !(X ^ Y) )
 ```
 
-If a number is even, then it is not odd and vice versa.
+If a integer is even, then it is not odd and vice versa.
 
 So, we can write:
 
