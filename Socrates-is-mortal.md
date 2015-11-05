@@ -1,4 +1,4 @@
-This is a simple example where one can demonstrate a classical example of inference.
+This is a simple classical example demonstrating inference.
 
 All men are mortal:
 
