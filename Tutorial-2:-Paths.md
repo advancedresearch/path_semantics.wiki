@@ -8,6 +8,13 @@ false(bool) -> false
 
 Now is it time to learn how paths work.
 
+Paths are the fundamental building block of how we express mathematical ideas in this notation.
+Some things will feel a bit familiar for mathematicians or programmers.
+It is based on an commonly used idea but extended for a more general case.
+
+Before we can use it as a powerful tool, we need to look at how functions are interpreted.
+The end result is very much the same as in most programming languages, but it will give you a new insight.
+
 Let us create another function:
 
 ```
