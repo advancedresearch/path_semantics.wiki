@@ -1,3 +1,12 @@
+Path semantics is a way of re-interpreting functions to express mathematical ideas.
+
+What makes path semantics special is that type membership is replaced by a "path" mechanism.
+This mechanism allows for expressing more flexible relationships between functions.
+The meaning, or semantics, is such that many mathematical statements can be expressed in a short and concise form.
+
+This tutorial introduces a notation using path semantics, showing how to describe type membership,
+logical gates and equality.
+
 A `bool` type has two members, `true` and `false`:
 
 ```
