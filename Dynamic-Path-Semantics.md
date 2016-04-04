@@ -159,3 +159,4 @@ fn append [len] [is_zero] ([len] [is_zero] a, [len] [is_zero] b) -> { !a || !b }
 
 - `f [g]` is ambiguous syntax with array indexing. Is there an alternative?
 Is not a problem when used in function declaration, though.
+- Some arguments might be mutated, making it more difficult to express before/after.
