@@ -1,7 +1,8 @@
 In the [last tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-4:-Equivalence-I) you learned that we can express equivalence:
 
 ```
-add [odd] = xor
+add [even] <=> eq
+add [odd] <=> xor
 ```
 
 What does equivalence mean?
@@ -33,13 +34,13 @@ no matter what paths you use as arguments.
 For example, when concatenating two lists, the length of the resulting list is the sum of the two lists:
 
 ```
-concat [length] = add
+concat [length] <=> add
 ```
 
-Since `add [odd] = xor`, we can write:
+Since `add [odd] <=> xor`, we can write:
 
 ```
-concat [length] [odd] = xor
+concat [length] [odd] <=> xor
 ```
 
 So, when concatenating two lists, one with odd number of elements and one with even number of elements, the resulting list always has an odd number of elements.
