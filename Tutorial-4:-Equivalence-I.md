@@ -26,6 +26,12 @@ We could write all these functions as a computation using `^` (xor) and `!` (not
 add [even] [:] (X, Y) -> ( !(X ^ Y) )
 ```
 
+This is the same as checking the two boolean values for equivalence:
+
+```
+add [even] [:] (X, Y) -> ( X == Y )
+```
+
 If a integer is even, then it is not odd and vice versa.
 
 So, we can write:
@@ -37,7 +43,7 @@ add [odd] [:] (X, Y) -> ( X ^ Y )
 With a function `xor(bool, bool) -> bool`, we can write:
 
 ```
-add [odd] = xor
+add [odd] <=> xor
 ```
 
 Now we have expressed an equivalence between two functions.
