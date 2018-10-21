@@ -32,7 +32,7 @@ This is the same as checking the two boolean values for equivalence:
 add [even] [:] (X, Y) -> ( X == Y )
 ```
 
-If a integer is even, then it is not odd and vice versa.
+If an integer is even, then it is not odd and vice versa.
 
 So, we can write:
 
