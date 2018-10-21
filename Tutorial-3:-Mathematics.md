@@ -49,7 +49,7 @@ add([:] 3, [:] 4) -> [:] 7
 add([:] 3, [:] 5) -> [:] 8
 ```
 
-Notice that adding two even integers always gives an even integer.
+Notice that adding two even integers always give an even integer.
 
 How do we express this with paths?
 
