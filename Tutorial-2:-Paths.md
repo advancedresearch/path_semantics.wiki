@@ -87,4 +87,4 @@ and(bool, bool) -> bool
 [:] (_, _) -> false
 ```
 
-In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-3:-Mathematics), we will see how paths becomes a building block for mathematics.
+In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-3:-Mathematics), we will see how paths become a building block for mathematics.
