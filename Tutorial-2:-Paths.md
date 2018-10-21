@@ -1,4 +1,4 @@
-In the [previous tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-1:-Types) we described how types and member of types are connected.
+In the [previous tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-1:-Types) we described how types and members of types are connected.
 
 ```
 true(bool) -> true
