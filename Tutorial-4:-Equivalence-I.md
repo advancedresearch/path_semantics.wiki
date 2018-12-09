@@ -26,7 +26,7 @@ We could write all these functions as a computation using `^` (xor) and `!` (not
 add [even] [:] (X, Y) -> ( !(X ^ Y) )
 ```
 
-This is the same as checking the two boolean values for equivalence:
+This is the same as checking the two boolean values for equality:
 
 ```
 add [even] [:] (X, Y) -> ( X == Y )
