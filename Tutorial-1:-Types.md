@@ -23,6 +23,9 @@ true(bool) -> true
 false(bool) -> false
 ```
 
+When there is only one possible input value, a function is called "atomic".
+Type members are atomic functions, because there can only be only one type per member.
+
 An alternative way is to write:
 
 ```
