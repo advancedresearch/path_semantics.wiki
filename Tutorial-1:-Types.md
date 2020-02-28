@@ -15,7 +15,7 @@ bool = { true, false }
 
 What does it mean that a type has members?
 
-Path semantics define this meaning as each member being a function taking the type as argument returning itself:
+Path semantics defines this meaning as each member being a function taking the type as argument returning itself:
 
 ```
 true(bool) -> true
