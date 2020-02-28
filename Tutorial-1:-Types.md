@@ -5,7 +5,7 @@ This mechanism allows for expressing more flexible relationships between functio
 The meaning, or semantics, is such that many mathematical statements can be expressed in a short and concise form.
 
 This tutorial introduces a notation using path semantics, showing how to describe type membership,
-logical gates and equality.
+logical gates and equivalence.
 
 A `bool` type has two members, `true` and `false`:
 
