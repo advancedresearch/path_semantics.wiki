@@ -48,7 +48,7 @@ and([true] true, [false] false) -> [false] false
 and([false] true, [true] true) -> [false] false
 ```
 
-In previous tutorial, you learned that a member of a type can be written `true: bool`.
+In the previous tutorial, you learned that a member of a type can be written `true: bool`.
 
 When the return value of a function leads back to itself, the path is implicitly known from the return value.
 
