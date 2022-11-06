@@ -7,29 +7,29 @@ Adding two even integers always results in an even number.
 can be expressed as:
 
 ```
-add [even] [:] (true, true) -> true
+add [even] [:] (true, true) ->| true
 ```
 
 However, this is not the whole story!
 
 ```
 add [even] [:]
-  (true, true) -> true
-  (false, false) -> true
-  (true, false) -> false
-  (false, true) -> false
+  (true, true) ->| true
+  (false, false) ->| true
+  (true, false) ->| false
+  (false, true) ->| false
 ```
 
 We could write all these functions as a computation using `^` (xor) and `!` (not):
 
 ```
-add [even] [:] (X, Y) -> ( !(X ^ Y) )
+add [even] [:] (X, Y) ->| ( !(X ^ Y) )
 ```
 
 This is the same as checking the two boolean values for equality:
 
 ```
-add [even] [:] (X, Y) -> ( X == Y )
+add [even] [:] (X, Y) ->| ( X == Y )
 ```
 
 If an integer is even, then it is not odd and vice versa.
@@ -37,10 +37,10 @@ If an integer is even, then it is not odd and vice versa.
 So, we can write:
 
 ```
-add [odd] [:] (X, Y) -> ( X ^ Y )
+add [odd] [:] (X, Y) ->| ( X ^ Y )
 ```
 
-With a function `xor(bool, bool) -> bool`, we can write:
+With a function `xor(bool, bool) ->| bool`, we can write:
 
 ```
 add [odd] <=> xor
