@@ -15,7 +15,13 @@ bool = { true, false }
 
 What does it mean that a type has members?
 
-Path semantics defines this meaning as each member being a function taking the type as argument returning itself:
+First, it is useful to learn about the idea of exponential objects.
+An exponential object `A -> B` is an arrow from one object `A` to another object `B`.
+There can be several kinds of exponential objects in a language.
+
+An atomic function is an exponential object, similar to a function, which only has one input and one output.
+
+Path semantics defines this meaning as each member being an atomic function taking the type as argument returning itself:
 
 ```
 true(bool) -> true
@@ -23,8 +29,24 @@ true(bool) -> true
 false(bool) -> false
 ```
 
-When there is only one possible input value, a function is called "atomic".  
 Type members are atomic functions, because there can only be only one type per member.
+
+Atomic functions prevents a member from belonging to different types, e.g:
+
+```
+true(bool) -> true
+true(nat) -> true
+```
+
+This is not valid since `true` is defined multiple times with different inputs.
+
+To prevent [Burali-Forti's paradox](https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox), the following convention is used for types:
+
+```
+bool(type{0}) -> bool
+
+type{n}(type{n+1}) -> type{n}  where n : nat
+```
 
 An alternative way is to write:
 
@@ -35,7 +57,7 @@ false: bool
 
 If I tell you `X: bool` then you know that `X` must be either `true` or `false`.
 
-After all, `true` and `false` are the only functions that take `bool` and return themselves.
+After all, `true` and `false` are the only atomic functions that take `bool` and return themselves.
 
 Given `true`, it is known that `true` has the form `(bool) -> true`.
 
