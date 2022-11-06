@@ -33,7 +33,7 @@ false(bool) ->| false
 
 Type members are atomic functions, because there can only be only one type per member.
 
-Atomic functions prevents a member from belonging to different types, e.g:
+Atomic functions prevent a member from belonging to different types, e.g:
 
 ```
 true(bool) ->| true
