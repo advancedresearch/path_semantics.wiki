@@ -48,6 +48,8 @@ and([true] true, [false] false) ->| [false] false
 and([false] true, [true] true) ->| [false] false
 ```
 
+By using these definitions, `and` now corresponds to a normal function.
+
 In the previous tutorial, you learned that a member of a type can be written `true: bool`.
 
 When the return value of a atomic function leads back to itself, the path is implicitly known from the return value.
