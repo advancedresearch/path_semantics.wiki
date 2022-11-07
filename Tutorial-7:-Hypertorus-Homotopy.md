@@ -66,7 +66,7 @@ We can write this in another way:
 f[g] <=> h[id]
 ```
 
-It means the loop `g` around `f` is can be substituted with the loop `id` around `h`.
+It means the loop `g` around `f` can be substituted with the loop `id` around `h`.
 
 In logic, we say that these two loops are propositionally related.
 
