@@ -72,6 +72,8 @@ The problem here is that we started thinking about a normal path which is comple
 concat[len x len -> id]
 ```
 
+There is no solution!
+
 This means, that normal paths have to be treated as mathematical objects on their own, not just syntax sugar.
 
 This idea is very similar to how complex numbers were introduced to solve algebraic problems,
