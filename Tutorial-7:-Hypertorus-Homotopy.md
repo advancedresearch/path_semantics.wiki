@@ -51,7 +51,7 @@ The torus is so small that is becomes indistinguishable from the loop `g` around
 Similarly, we can create arbitrary higher hypertoruses around points.
 
 ```
-f[id[id[id[id[id]...]]]]
+f[id[id[id[id[id...]]]]]
 ```
 
 Now, `f[g]` might be another point `h`:
