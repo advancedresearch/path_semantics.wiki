@@ -67,3 +67,5 @@ It means the loop `g` around `f` is can be substituted with the loop `id` around
 In logic, we say that these two loops are propositionally related.
 
 The idea of creating hypertoruses and relate them propositionally, is called "Hypertorus Homotopy".
+
+Hypertorus Homotopy is the interpretation of Homotopy Theory using normal paths.
