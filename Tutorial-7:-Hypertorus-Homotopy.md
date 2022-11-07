@@ -73,3 +73,5 @@ In logic, we say that these two loops are propositionally related.
 The idea of creating hypertoruses and relate them propositionally, is called "Hypertorus Homotopy".
 
 Hypertorus Homotopy is the interpretation of Homotopy Theory using normal paths.
+
+In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-8:-Holes,-Tunnels-and-Spheres), you will learn about holes, tunnels and spheres.
