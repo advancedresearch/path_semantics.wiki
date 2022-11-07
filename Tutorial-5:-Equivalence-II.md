@@ -46,3 +46,5 @@ concat [length] [odd] <=> xor
 So, when concatenating two lists, one with odd number of elements and one with even number of elements, the resulting list always has an odd number of elements.
 
 No matter which path we take from a function identical to another, we get the same results.
+
+In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-6:-Normal-Path-Composition), you will learn about normal path composition.
