@@ -82,3 +82,5 @@ because complex numbers are easier to use in the theorem proving process than re
 Normal paths simplifies reasoning about functions in the same way complex numbers simplifies reasoning about real numbers.
 
 In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-7:-Hypertorus-Homotopy), you will learn about hypertorus homotopy.
+
+In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-8:-Holes,-Tunnels-and-Spheres), you will learn about holes, tunnels and spheres.
