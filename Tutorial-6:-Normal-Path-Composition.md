@@ -78,3 +78,5 @@ This idea is very similar to how complex numbers were introduced to solve algebr
 because complex numbers are easier to use in the theorem proving process than real numbers.
 
 Normal paths simplifies reasoning about functions in the same way complex numbers simplifies reasoning about real numbers.
+
+In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-7:-Hypertorus-Homotopy), you will learn about hypertorus homotopy.
