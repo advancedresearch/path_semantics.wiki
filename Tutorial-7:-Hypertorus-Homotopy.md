@@ -44,11 +44,15 @@ For example:
 f[g[id]]
 ```
 
-Here, `g` is a torus around the point `f`.
+Here, `id` is a torus around the loop `g` around the point `f`.
 
 The torus is so small that is becomes indistinguishable from the loop `g` around the point `f`.
 
 Similarly, we can create arbitrary higher hypertoruses around points.
+
+```
+f[id[id[id[id[id]...]]]]
+```
 
 Now, `f[g]` might be another point `h`:
 
