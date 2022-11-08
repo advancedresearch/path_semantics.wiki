@@ -76,3 +76,5 @@ A sphere can be continuously transformed into a point.
 The transformation of the sphere into a point is a homotopy.
 
 In summary: One can reason about holes and other similar objects such as tunnels and spheres using normal paths in the same way one can reason about points.
+
+In the [next tutorial](https://github.com/advancedresearch/path_semantics/wiki/Tutorial-9:-Determinism-vs-Non-Determinism), you will learn about determinism vs non-determinism.
