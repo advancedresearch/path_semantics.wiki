@@ -105,7 +105,7 @@ but it is possible to create a language with a such property, by implementing al
 
 ### Summary
 
-- `f{c}` filters `f` by `c`
+- `f{c}` filters inputs of `f` by `c`
 - `∀f` are the inputs of `f`
 - `∃f` are the outputs of `f`
 - `|f|` counts values satisfying `f`
