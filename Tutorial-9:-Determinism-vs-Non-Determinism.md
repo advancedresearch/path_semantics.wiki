@@ -23,7 +23,7 @@ f : A -> B  where ∀ x : A { |∃f{(= x)}| == 1 }
 Here, `|∃f{(= x)}|` counts the number of output values:
 
 ```
-|∃f{(= x)}| = ∑ y : B { if ∃f{(= x)}(y) { 1 } else { 0 } }
+|∃f{(= x)}| = ∑ y : B { if (∃f{(= x)})(y) { 1 } else { 0 } }
 ```
 
 The expression `f{(= x)}` filters the input such that only values equal to `x` passes through,
@@ -51,6 +51,14 @@ Therefore, it makes no sense to say that all deterministic functions are points.
 
 ### Non-deterministic functions are holes
 
+In general, a non-deterministic function can be defined as:
+
+```
+f : A -> B  where !∀ x : A { |∃f{(= x)}| == 1 }
+```
+
+However, using this definition can be difficult e.g. when reasoning about holes.
+
 Now, imagine a function `f`:
 
 ```
@@ -59,7 +67,7 @@ f : A -> B  where |A| < |B|
 
 This function can still be a point, because it is not necessary to cover the whole type of `B`.
 
-To express a non-deterministic, I need a stronger statement:
+To express a non-deterministic function using this idea, I need a stronger statement:
 
 ```
 f : A -> B  where |∀f| < |∃f|
