@@ -88,7 +88,7 @@ For example:
 ```
 ∵ add : nat x nat -> nat
 ∵ add[even x even -> id]  where |∀add[even x even -> id]| < |∃add[even x even -> id]|
-∴ add[even x even -> id]  where |bool x bool| < |\true|
+∴ add[even x even -> id]  where |bool x bool| < |\(_ : nat) = true|
 ∴ add[even x even -> id]  where |4| < |nat|
 ∴ add[even x even -> id]
 ```
