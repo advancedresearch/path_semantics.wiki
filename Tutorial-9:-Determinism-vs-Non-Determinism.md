@@ -17,7 +17,7 @@ If you like to, then you can skip these details and read the summary.
 A point `f : A -> B` has the property that every input `x : A` only has one output `f(x) : B`:
 
 ```
-f : A -> B)  where ∀ x : A { |∃f{(= x)}| == 1 }
+f : A -> B  where ∀ x : A { |∃f{(= x)}| == 1 }
 ```
 
 Here, `|∃f{(= x)}|` counts the number of output values:
