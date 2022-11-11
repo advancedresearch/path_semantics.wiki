@@ -54,7 +54,7 @@ f[g1][g2]
 ```
 
 Here, `f[g1]` has no solution, which creates a hole.
-The loop `g2` closes the hole such that it can be contracted to a point and hence form a sphere.
+The loop `g2` closes the hole such that the loop can be contracted to a point and hence form a sphere (see [Poincaré conjecture](https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture)).
 
 In the example used before:
 
