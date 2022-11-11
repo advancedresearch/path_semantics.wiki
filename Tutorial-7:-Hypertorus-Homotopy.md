@@ -12,9 +12,14 @@ Every function `f` has a normal path:
 f[id] <=> f
 ```
 
-In [Homotopy Theory](https://en.wikipedia.org/wiki/Homotopy_theory), this can be thought of as a loop around a point `f`.
+In [Homotopy Theory](https://en.wikipedia.org/wiki/Homotopy_theory), this can be thought of as a loop `id` around a point `f`.
 
 The loop is so small that it becomes indistinguishable from the point itself.
+
+*Notice! Path Semantics does not require an interpretation in Homotopy Theory to be used for formal theorem proving.
+A such interpretation is meant to help intuition about cases that are hard to reason about from a normal programming perspective.
+For example, a loop only works as a correct metaphor when the domain of a function can be sub-divided into contractible sets.
+You should keep in mind that there are more advanced mathematical arguments behind the Homotopy Theory interpretation.*
 
 When we compose normal paths, we project the loop around `f` onto new loops.
 
