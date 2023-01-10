@@ -76,6 +76,16 @@ There is no solution!
 
 This means, that normal paths have to be treated as mathematical objects on their own, not just syntax sugar.
 
+```
+f[g1 -> g2] == g2 . f . inv(f)
+```
+
+Here, the `inv` operator is imaginary, hence an "imaginary inverse" operator.
+
+In Path Semantical Logic, one expresses an "actual inverse" of `f` as a proof of `~inv(f)`.
+By decoupling the model of the inverse from syntactical manipulation of expressions,
+solvers (such as theorem proving assistants or automated theorem provers) can prove more stuff in less steps.
+
 This idea is very similar to how complex numbers were introduced to solve algebraic problems,
 because complex numbers are easier to use in the theorem proving process than real numbers.
 
