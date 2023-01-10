@@ -20,13 +20,26 @@ Other words that mathematicians use is "extensionality" and "intensionality" to 
 objects are made equal when their properties are equal (extensional), or not (intensional).
 
 Any argument we can give to `add [odd]` will return the same results as `xor`.
+Therefore, `add [odd]` is extensionally equal to `xor`.
 
 But, `add [odd]` takes `(bool, bool)` and returns a `bool`!
+These are types and not values!
 How can this be equivalence?
 
 Wait a second! What is going on here?
 
 Path semantics defines equivalence between two functions as them being identical.
+
+Remember the following rule:
+
+```
+[F] [:] X == [:] [F] X
+```
+
+Since we can put an `[:] after `add [odd]`, anything that follows must also satisfy `add [:] [odd]`.
+It means, when using `xor [:]`, it can be interpreted in a different way using `add` and `odd`.
+
+The rule above ensures that these two functions are not just equivalent, but also identical.
 
 How is "identical" different from "equal"?
 
