@@ -7,6 +7,18 @@ add [odd] <=> xor
 
 What does equivalence mean?
 
+Equivalences as relation `==` in mathematics is a relation with 3 axioms:
+
+- `A == A` (reflexivity)
+- `(A == B) => (B == A)` (symmetry)
+- `(A == B) & (B == C) => (A => C)` (transitivity)
+
+However, from a "path" perspective, equivalence can be translated as "uniquely determined".
+Equivalence gives us the tools to talk about what it means to distinguish objects or make them equal to each other.
+
+Other words that mathematicians use is "extensionality" and "intensionality" to talk about whether
+objects are made equal when their properties are equal (extensional), or not (intensional).
+
 Any argument we can give to `add [odd]` will return the same results as `xor`.
 
 But, `add [odd]` takes `(bool, bool)` and returns a `bool`!
