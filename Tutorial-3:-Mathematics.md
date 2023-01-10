@@ -81,6 +81,10 @@ We have expressed a mathematical idea!
 
 One last rule: When writing `[even] [:] X`, one can also choose to write `[:] [even] X`.
 These two ways corresponds to two different ways of interpreting the path.
-The paths needs to commute in order to be used correctly, `[F] [:] X == [:] [F] X`.
+The paths needs to commute in order to be used correctly:
+
+```
+[F] [:] X == [:] [F] X
+```
 
 In the [next tutorial](https://github.com/bvssvni/math_notation/wiki/Tutorial-4:-Equivalence-I) we will expand on this technique to equivalence.
