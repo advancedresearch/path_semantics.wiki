@@ -36,7 +36,7 @@ Remember the following rule:
 [F] [:] X == [:] [F] X
 ```
 
-Since we can put an `[:] after `add [odd]`, anything that follows must also satisfy `add [:] [odd]`.
+Since we can put an `[:]` after `add [odd]`, anything that follows must also satisfy `add [:] [odd]`.
 It means, when using `xor [:]`, it can be interpreted in a different way using `add` and `odd`.
 
 The rule above ensures that these two functions are not just equivalent, but also identical.
