@@ -4,8 +4,17 @@ What makes path semantics special is that type membership is replaced by a "path
 This mechanism allows for expressing more flexible relationships between functions.
 The meaning, or semantics, is such that many mathematical statements can be expressed in a short and concise form.
 
+A "path" can be formal in mathematics, but also informal.
+It can be hard to wrap your head around this idea, because it is very powerful.
+There are not just one kind of paths, but many.
+
+Explaining what a "path" means in general is kind of like explaining Zen.
+In fact, many religions started out naming themselves "The Way", or something like that, before choosing another name.
+When studying mathematics, paths occur everywhere and yet there is no single best method to describe them.
+This is a problem that only can be solved by more research.
+
 This tutorial introduces a notation using path semantics, showing how to describe type membership,
-logical gates and equivalence.
+logical gates and equivalence. The approach used here is to arrive at formal reasoning through informal means.
 
 A `bool` type has two members, `true` and `false`:
 
