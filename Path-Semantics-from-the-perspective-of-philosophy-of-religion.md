@@ -198,7 +198,9 @@ In Path Semantics, the choice of the core axiom is often asymmetric, such that a
 - `x ~~ y` (quality) can be written `(x == y) & ~x & ~y`
 - `x ~!~ y` (aquality) can be written `(x == y) & ~!x & ~!y`
 
-Yet, in relation to the choice of the asymmetric core axiom, the duality get a different meaning. One often thinks about mathematics as being biased toward Platonism and this bias becomes an example of the "forgotten mathematics" that is its duality.
+The Seshatic Goddess might be thought of as a perfect mirror image of the Platonic God, forgotten formally and rediscovered through a spiritual journey. In relation to the choice of the asymmetric core axiom, the duality get a meaning by difference. One often thinks about mathematics as being biased toward Platonism and this bias becomes an example of the "forgotten mathematics" that is its duality.
+
+In Path Semantics, one can divide theories into Inside and Outside. The philosophy of Inside is Seshatic Platonism and the philosophy of the Outside is Platonic Seshatism.
 
 Just like the Platonic God is about separation, there is an entirely different perspective of God that one can think about it as the dual or opposite. However, it is important to remember that this duality is kind of an illusion. In mathematics duality is very important and notions of equivalence are often generalized to cases where two objects opposite to each other are considered equivalent.
 
