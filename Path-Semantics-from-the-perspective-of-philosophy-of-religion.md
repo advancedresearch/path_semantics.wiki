@@ -58,7 +58,7 @@ Path semanticists think that the qubit operator is a natural development to make
 
 Yet, the qubit operator `~` is not the only operator necessary to make Path Semantics work formally. For example, path semantical order `<` or exponential propositions `^` play very important roles in the formal theory. However, should one pick one operator, it would be the qubit operator `~`.
 
-It is like, should logic be extended in some way that allows more expressive thoughts, connecting physics, logic, mathematics and philosophy, but not more that the bare minimum, then the qubit operator `~` might be the easiest way to do that. The importance of this operator in Path Semantics is paramount.
+It is like, should logic be extended in some way that allows more expressive thoughts, connecting physics, logic, mathematics and philosophy, but not more than the bare minimum, then the qubit operator `~` might be the easiest way to do that. The importance of this operator in Path Semantics is paramount.
 
 Yet, this is not the full story. The qubit operator `~` alone is too abstract to form specific biases of language that are associated with the idea of God. Instead, one talks about its meaning in relation to applying it to some argument `x`. It does not matter what `x` is, but it is of vital importance to understand that `x` here means a proposition. A proposition is like a "thought" in logic. Propositions can be arbitrary complex.
 
