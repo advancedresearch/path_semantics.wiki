@@ -105,3 +105,13 @@ This sense of superiority versus inferiority, comes with an underlying understan
 
 When we say "Platonic God" it sounds like a joke, because using a modifier in front of the word "God" makes people take it less seriously. Yet, there are many stereotypical attributes of the Platonic God that one takes seriously in various religions. For example, that God is outside space and time. Some people think this is an important belief, due to the expression of superiority that God has in relation to the world and beings within it. There are also some aspects of the Platonic God which, when easy to make fun of, are attributed to those of other gods that people worship. Perhaps, this is a form of psychological projection of aspects of some ideas, that might feel intuitive at first, but sounds a bit stupid after while. These aspects that are not liked, are attributed to other people's beliefs one wishes to undermine in a competition.
 
+The Platonic God takes up no space nor time in the world, yet tends to consume it as a kind of abstract [Symbol of Power](https://github.com/advancedresearch/path_semantics/blob/master/papers-wip2/symbols-of-power.pdf). A Symbol of Power is a system that is:
+
+- not well defined (undecidable)
+- manipulates on a massive scale (powerful)
+- has long reach across space and time (potent)
+- never manifests physically directly (immaterial)
+
+Another example of a Symbol of Power is money. Symbols of Power are important in the research on AI safety.
+
+It is often from the perspective of the Platonic God as a Symbol of Power, that the "irony" of God existing outside space and time appears. Psychologists refer to this phenomena as "self-fulfilling prophecies". When people believe something, they might make it come true, just because they believe it. However, no amount of effort can make the Platonic God become absolutely true. This is because the Platonic God is not provable, by definition, in Path Semantics. Yet, if people believe the Platonic God to be absolutely true, then from within that language, it seems absolutely true. To distinguish between beliefs that assume something and beliefs that holds in all possible worlds, one uses tautological reasoning. A self-fulfilling prophecy is tautological in the sense that `(~x => ~x)^true`. This means, that when one assumes `~x`, one can prove `~x` in all possible worlds. While the Platonic God can not be proven to be true, a self-fulfilling prophecy might come true out of belief in the Platonic God. For example, working together has real physical consequences even when the people who work together do so out of unsound reasoning.
