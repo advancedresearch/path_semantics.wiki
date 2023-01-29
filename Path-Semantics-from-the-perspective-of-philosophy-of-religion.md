@@ -26,11 +26,11 @@ This is the same as `x ~~ x` (self-quality). Notice that Path Semantics uses "qu
 
 What is curious about `~x` is that it does not look like the idea of God from first impressions.
 
-For example, how can it make sense that "God is everywhere" formally? The technical answer is that `~x` in the classical model and be interpreted as "any proposition".
+For example, how can it make sense that "God is everywhere" formally? The technical answer is that `~x` in the classical model can be interpreted as "any proposition". The sense that God is everywhere is a projection onto every possible proposition.
 
-How can it make sense that "God knows everything" formally? The technical answer is that `~x` is congruent by tautological equality.
+How can it make sense that "God knows everything" formally? The technical answer is that `~x` is congruent by tautological equality. It is not sufficient to know `x == y` to prove `~x == ~y`. One must use `(x == y)^true` to show that `(~x == ~y)^true`. It is a kind of stronger statement that requires tautological reasoning. Translated into spiritual thought, that knowledge about everything is required.
 
-How can it make sense that "God has a son" formally? The technical answer is `x ~~ y` implies `~x` and `~y`.
+How can it make sense that "God has a son" formally? The technical answer is `x ~~ y` implies `~x` and `~y`. When witnessing quality between two propositions, one can conclude self-quality of each proposition. In Christianity, the disciples witnessed Jesus' life and could infer the existence of the Father from the belief that Jesus was God's son.
 
 These interpretations are biased toward Judaism, which is a small subset of the total space of religions on Earth. One might e.g. mistakenly believe that `x ~~ y` is a "proof" that Jesus exists, while the actual way path semanticists think about this topic is that `x ~~ y` is related to avatars. Since Jesus might be thought of as an avatar of God, `x ~~ y` does not point toward Jesus in particular, but to any equivalence class of avatars associated with the idea of God. In other religions, e.g. Hinduism and Buddhism, such avatars might be thought of as incarnations. There are different ways to think about incarnations, different branches of interpretations of holy texts etc.
 
