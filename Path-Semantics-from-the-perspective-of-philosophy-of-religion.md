@@ -150,3 +150,8 @@ However, since the qubit operator `~` is often used to formulate other stuff tha
 it might not be very ergonomic to have a whole list of different qubit operators.
 There is a sense in which the models want to share a common qubit operator that synchronizes their internal definitions.
 In this sense, a model is assigned a qubit operator that functions as a "social label" for a group of people.
+
+In many models, the qubit operator is used behind the scenes, such that it does not appear in the final model to the user.
+This means, without a way to referring to the qubit operator, that the user has no control over how it is defined.
+In turn, this makes it difficult to reason from within models about how qubit operators ought to be controlled.
+The consequence is that it is easier to assume a common qubit operator when generalizing over multiple models and integrating them.
