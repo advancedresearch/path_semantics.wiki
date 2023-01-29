@@ -155,3 +155,26 @@ In many models, the qubit operator is used behind the scenes, such that it does 
 This means, without a way to referring to the qubit operator, that the user has no control over how it is defined.
 In turn, this makes it difficult to reason from within models about how qubit operators ought to be controlled.
 The consequence is that it is easier to assume a common qubit operator when generalizing over multiple models and integrating them.
+
+From within a model, the perspective of the qubit operator might seem as if it is "outside space and time".
+In some way, it is inaccessible, but if the internal language of the model is powerful enough,
+one can open up a logical "portal" which give glimpses into the possible underlying logic of the model itself.
+This is essentially what is done in Path Semantics, where the qubit operator is defined using mechanisms
+that allows constructions of logical models. Path Semantics can not prove stuff about the "actual world" in the sense
+of having direct influence over the world, but it allows constructing models which properties can be formalized logically.
+
+This activity, of constructing models using the qubit operator, resembles the idea of how the Platonic God creates the universe.
+Basically, the Platonic God is kind of like a programmer in some sense,
+where the stuff that happens in a universe are proofs that the programmer construct.
+The events happen at the choice of the programmer in the external space and time,
+such that one can say from the coherence of internal events that the space-time of the universe is separated,
+by choice, from the Platonic God. However, should the Platonic God one day decide to interfere, it might do so,
+due to the agency that is attributed to it. Thus, the Platonic God is less separated from the world,
+by being enable to act its will upon it, while the world is less able to enable agency onto the spiritual world of the Platonic God.
+The agency of the world is not necessarily given and various conditions are imagined to allow "escaping" the physical and natural realm.
+
+Some notion of interacting with the spiritual realm is associated with "purity".
+A common form of such religious worship is to empty one's own mind, which can be interpreted as tautological congruence of `~x`.
+To change `~x` into `~y`, it not sufficient that `x == y`, but one needs to prove `(x == y)^true`.
+Thus, the influence is only possible when there is some kind of extra truthful equivalence, associated with emptiness and purity.
+
