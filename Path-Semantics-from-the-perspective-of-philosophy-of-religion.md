@@ -114,4 +114,39 @@ The Platonic God takes up no space nor time in the world, yet tends to consume i
 
 Another example of a Symbol of Power is money. Symbols of Power are important in the research on AI safety.
 
-It is often from the perspective of the Platonic God as a Symbol of Power, that the "irony" of God existing outside space and time appears. Psychologists refer to this phenomena as "self-fulfilling prophecies". When people believe something, they might make it come true, just because they believe it. However, no amount of effort can make the Platonic God become absolutely true. This is because the Platonic God is not provable, by definition, in Path Semantics. Yet, if people believe the Platonic God to be absolutely true, then from within that language, it seems absolutely true. To distinguish between beliefs that assume something and beliefs that holds in all possible worlds, one uses tautological reasoning. A self-fulfilling prophecy is tautological in the sense that `(~x => ~x)^true`. This means, that when one assumes `~x`, one can prove `~x` in all possible worlds. While the Platonic God can not be proven to be true, a self-fulfilling prophecy might come true out of belief in the Platonic God. For example, working together has real physical consequences even when the people who work together do so out of unsound reasoning.
+It is often from the perspective of the Platonic God as a Symbol of Power, that the "irony" of God existing outside space and time appears. Psychologists refer to this phenomena as "self-fulfilling prophecies". When people believe something, they might make it come true, just because they believe it. However, no amount of effort can make the Platonic God become absolutely true. This is because the Platonic God is not provable, by definition, in Path Semantics. Yet, if people believe the Platonic God to be absolutely true, then from within that language, it seems absolutely true. To distinguish between beliefs that assume something and beliefs that holds in all possible worlds, one uses tautological reasoning. A self-fulfilling prophecy is tautological in the sense that `(~x => ~x)^true`. This means, that when one assumes `~x`, one can prove `~x` in all possible worlds.
+
+While the Platonic God can not be proven to be true, a self-fulfilling prophecy might come true out of belief in the Platonic God. For example, working together has real physical consequences even when the people who work together do so out of unsound reasoning.
+
+It is known from Game Theory that rational agents might lock themselves into bad Nash equilibriums,
+such that no single agent can get a better outcome by changing their own decision independently of the other agents.
+A way to get out of a bad Nash equilibrium is to announce the change of decision in public to make all agents synchronize with each other.
+So, there are games where irrational behavior pays off more than rational behavior.
+
+In a human society, there can be competing beliefs in Platonic Gods.
+One group of people might be in conflict with another group of people due to differences in their beliefs.
+Sometimes, it not the gods as such that causes the conflict, but that they work as a social label on groups of people.
+Studies have shown that dividing people into groups might be sufficient to cause conflicts.
+
+So, it is possible that many wars throughout history have been fought due to erroneous reasoning about Platonic Gods,
+due to higher rewards in bad Nash equilibriums and due to using beliefs in Platonic Gods as labels on groups of people.
+
+There is no theoretical reason why two or more Platonic Gods can not coexist.
+The argument that conflicting beliefs in Platonic Gods exist,
+comes from the idea that the Platonic God created the universe.
+There is only one universe, so there is one Platonic God who creates it.
+
+The reason that one does not consider multiple Platonic Gods creating the universe,
+is due to the attributed agency per Platonic God.
+The agency is thought of as a a kind of will or plan that the Platonic God has.
+Different Platonic Gods might have different plans, so they would not work together to create a single universe.
+
+It is also common to believe that all worlds beyond the universe are "owned" in some sense by the Platonic God.
+These worlds are considered inferior to the Platonic God's superiority.
+
+Formally, `~x`  might be written `qubit(x)`. It is possible to extend the `qubit` function to some list,
+e.g. `qubit[i](x)` that allows multiple Platonic Gods to exist side by side.
+However, since the qubit operator `~` is often used to formulate other stuff that in turn is used to prove things,
+it might not be very ergonomic to have a whole list of different qubit operators.
+There is a sense in which the models want to share a common qubit operator that synchronizes their internal definitions.
+In this sense, a model is assigned a qubit operator that functions as a "social label" for a group of people.
