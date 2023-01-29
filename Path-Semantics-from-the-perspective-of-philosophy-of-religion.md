@@ -24,7 +24,17 @@ When not interpreted literally, God might be thought of as the "qubit" operator 
 
 This is the same as `x ~~ x` (self-quality). Notice that Path Semantics uses "quality" as in "equality" without the "e", because `~~` is a partial equivalence relation. One can define quality from qubit and vice versa, so it is not wrong to write `~x` as a way of talking about the most central operation of study in Path Semantics.
 
-Why this exact operation and not other operations, is a complex topic. One argument is that the qubit operator `~` extends Intuitionistic Logic in a way that seems "supernatural" in relation to the rest of logic.
+What is curious about `~x` is that it does not look like the idea of God from first impressions.
+
+For example, how can it make sense that "God is everywhere" formally? The technical answer is that `~x` in the classical model and be interpreted as "any proposition".
+
+How can it make sense that "God knows everything" formally? The technical answer is that `~x` is congruent by tautological equality.
+
+How can it make sense that "God has a son" formally? The technical answer is `x ~~ y` implies `~x` and `~y`.
+
+These interpretations are biased toward Judaism, which is a small subset of the total space of religions on Earth. One might e.g. mistakenly believe that `x ~~ y` is a "proof" that Jesus exists, while the actual way path semanticists think about this topic is that `x ~~ y` is related to avatars. Since Jesus might be thought of as an avatar of God, `x ~~ y` does not point toward Jesus in particular, but to any equivalence class of avatars associated with the idea of God. In other religions, e.g. Hinduism and Buddhism, such avatars might be thought of as incarnations. There are different ways to think about incarnations, different branches of interpretations of holy texts etc.
+
+Why this exact qubit operation `~` and not other operations, is a complex topic. One argument is that the qubit operator `~` extends Intuitionistic Logic in a way that seems "supernatural" in relation to the rest of logic.
 
 Intuitionistic Logic, also called "constructive logic" is perhaps the most important logical language in the world today. There are other languages, e.g. linear logic, but these are often considered more at the "research stage" at this point in time, although they are fully formalized. Most of formal mathematics today can be considered related to Intuitionistic Logic. This logic is characterized by the property that one can not prove that `x` is either true or false. One needs a proof of `x` being true, or a proof of `x` being false. It is possible to assume a proof of `x` being either true or false and this results in classical logic.
 
