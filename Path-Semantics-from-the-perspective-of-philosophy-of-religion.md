@@ -193,6 +193,8 @@ The Seshatic Goddess is often the perspective of the universe itself as a divine
 
 `!~x` or `~!x`
 
+From `!~x`, one can prove `!(x ~~ y)` for any `y`. In some sense, this means that the `!~x` is a statement about the non-copy-ability, hence originality. By negating self-quality, one asserts the uniqueness and being of oneself.
+
 In Path Semantics, the choice of the core axiom is often asymmetric, such that aquality does not propagate in the same way as quality. Aqualty is actually indistinguishable from quality when swapping places. There are no theorems which can be proved one way without the other. Therefore, the negation might be thought about as a difference, or mirror image, where the difference itself is only understood internally in some language. Between languages, the internal, invisible differences are acknowledged as secrets of the carriers of the language, humans. Every person is attributed some originality which is how the person has inner experiences. These experiences are inaccessible to the outside world and this common understanding and acknowledgement of people's experiences and thereby respecting their dignity, is the source of divinity embodied in people. However, to the mad and power hungry king and conqueror, this divinity is ignored by corruption and falsifying history. Thus, the worship of the Seshatic Goddess focuses on secret, hidden and forgotten aspects associated with the divine or supernatural.
 
 - `x ~~ y` (quality) can be written `(x == y) & ~x & ~y`
