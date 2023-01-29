@@ -191,6 +191,15 @@ In general, separation from the divine and supernatural world is an important pa
 
 The Seshatic Goddess is often the perspective of the universe itself as a divine entity, that sacrifices itself for its children. This process of sacrifice is time. There is no separation between people and the Seshatic Goddess. At the same time, there is an ambiguity in the ethical predictions such that the sacrifice happens regardless of whether people will be good or bad. This idea comes from a mother who loves her children unconditionally.
 
+`!~x` or `~!x`
+
+In Path Semantics, the choice of the core axiom is often asymmetric, such that aquality does not propagate in the same way as quality. Aqualty is actually indistinguishable from quality when swapping places. There are no theorems which can be proved one way without the other. Therefore, the negation might be thought about as a difference, or mirror image, where the difference itself is only understood internally in some language.
+
+- `x ~~ y` (quality) can be written `(x == y) & ~x & ~y
+- `x ~!~ y` (aquality) can be written `(x == y) & ~!x & ~!y`
+
+Yet, in relation to the choice of the asymmetric core axiom, the duality get a different meaning. One often thinks about mathematics as being biased toward Platonism and this bias becomes an example of the "forgotten mathematics" that is its duality.
+
 Just like the Platonic God is about separation, there is an entirely different perspective of God that one can think about it as the dual or opposite. However, it is important to remember that this duality is kind of an illusion. In mathematics duality is very important and notions of equivalence are often generalized to cases where two objects opposite to each other are considered equivalent.
 
 The Seshatic Goddess is the universe itself with an associated pluralistic agency. In ancient religions, it was common to worship Mother Earth who give birth to all life. The thought that the universe is a god, might seem strange from a monotheistic perspective. It might even sound like embracing a point of view of physicalism. However, monotheistic religions in western countries have in many centuries suppressed pluralistic religions to a degree where the underlying ideas are no longer associated as "true" faith. For many people, some process is needed just to understand the fundamental principles, not even to question one's own belief structures. When the identity of a religion is strongly biased toward the Platonic God, it can be difficult for people to relate their inner spiritual experiences in a way that is not completely overwhelmed by their cultural background.
