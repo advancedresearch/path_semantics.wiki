@@ -178,3 +178,11 @@ A common form of such religious worship is to empty one's own mind, which can be
 To change `~x` into `~y`, it not sufficient that `x == y`, but one needs to prove `(x == y)^true`.
 Thus, the influence is only possible when there is some kind of extra truthful equivalence, associated with emptiness and purity.
 
+One naive interpretation of `~x` as the Platonic God is that it points to the Platonic God "directly".
+However, a less naive interpretation is that it makes room for religious thoughts.
+In this space of possibilities, the ideas of the Platonic God can take shape and form.
+This is possible because `~x` does not belong to normal logic and thereby not belonging to the physical world by logical necessity.
+The ideas about the Platonic God is also a kind of separation between one's own thoughts about the physical world,
+the thoughts about the spiritual world.
+
+In general, separation from the divine and supernatural world is an important part of the perspective of religious thoughts that are biased toward the Platonic God. Without the separation, there is no desire to be reunited with the creator of the universe.
