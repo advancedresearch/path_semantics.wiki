@@ -14,6 +14,10 @@ When presenting this material, it is important to be careful, such that people d
 
 ### God
 
+How people think about God, or the idea of God in general, is a very complex topic. At first, it seems so complex that one would expect that this topic can never be fully understood formally. The very idea that a formal expression can be suitable, might even seem impossible or absurd. This requires elaboration, both to people who are experienced in religious reasoning, and, of course, mathematicians that might be interested in the formal aspects. Understandably, satisfying both groups can be challenging. On one hand, the intimate aspects of religious reasoning must be taken seriously as a language of thoughts. On the other hand, Path Semantics can be very technical and the ideas that are expressed can look deceptively simple. Therefore, the approach taken here is to just jump directly into how path semanticists think about this topic and flesh out the details, going in the directions of religious reasoning and technical details at once.
+
+To readers who do not understand the technical details, it is recommended to skip paragraphs or focus on sentences that summarizes ideas.
+
 When not interpreted literally, God might be thought of as the "qubit" operator `~` applied to some proposition `x`.
 
 `~x`
