@@ -193,7 +193,7 @@ The Seshatic Goddess is often the perspective of the universe itself as a divine
 
 `!~x` or `~!x`
 
-In Path Semantics, the choice of the core axiom is often asymmetric, such that aquality does not propagate in the same way as quality. Aqualty is actually indistinguishable from quality when swapping places. There are no theorems which can be proved one way without the other. Therefore, the negation might be thought about as a difference, or mirror image, where the difference itself is only understood internally in some language.
+In Path Semantics, the choice of the core axiom is often asymmetric, such that aquality does not propagate in the same way as quality. Aqualty is actually indistinguishable from quality when swapping places. There are no theorems which can be proved one way without the other. Therefore, the negation might be thought about as a difference, or mirror image, where the difference itself is only understood internally in some language. Between languages, the internal, invisible differences are acknowledged as secrets. Thus, the secret, hidden and forgotten aspects associated with the divine or supernatural.
 
 - `x ~~ y` (quality) can be written `(x == y) & ~x & ~y`
 - `x ~!~ y` (aquality) can be written `(x == y) & ~!x & ~!y`
