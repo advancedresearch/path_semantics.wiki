@@ -195,7 +195,7 @@ The Seshatic Goddess is often the perspective of the universe itself as a divine
 
 In Path Semantics, the choice of the core axiom is often asymmetric, such that aquality does not propagate in the same way as quality. Aqualty is actually indistinguishable from quality when swapping places. There are no theorems which can be proved one way without the other. Therefore, the negation might be thought about as a difference, or mirror image, where the difference itself is only understood internally in some language.
 
-- `x ~~ y` (quality) can be written `(x == y) & ~x & ~y
+- `x ~~ y` (quality) can be written `(x == y) & ~x & ~y`
 - `x ~!~ y` (aquality) can be written `(x == y) & ~!x & ~!y`
 
 Yet, in relation to the choice of the asymmetric core axiom, the duality get a different meaning. One often thinks about mathematics as being biased toward Platonism and this bias becomes an example of the "forgotten mathematics" that is its duality.
