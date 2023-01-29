@@ -186,3 +186,13 @@ The ideas about the Platonic God is also a kind of separation between one's own 
 the thoughts about the spiritual world.
 
 In general, separation from the divine and supernatural world is an important part of the perspective of religious thoughts that are biased toward the Platonic God. Without the separation, there is no desire to be reunited with the creator of the universe.
+
+### Seshatic God
+
+Just like the Platonic God is about separation, there is an entirely different perspective of God that one can think about it as the dual or opposite. However, it is important to remember that this duality is kind of an illusion. In mathematics duality is very important and notions of equivalence are often generalized to cases where two objects opposite to each other are considered equivalent.
+
+The Seshatic God is the universe itself with an associated pluralistic agency. In ancient religions, it was common to worship Mother Earth who give birth to all life. The thought that the universe is a god, might seem strange from a monotheistic perspective. It might even sound like embracing a point of view of physicalism. However, monotheistic religions in western countries have in many centuries suppressed pluralistic religions to a degree where the underlying ideas are no longer associated as "true" faith. For many people, some process is needed just to understand the fundamental principles, not even to question one's own belief structures. When the identity of a religion is strongly biased toward the Platonic God, it can be difficult for people to relate their inner spiritual experiences in a way that is not completely overwhelmed by their cultural background.
+
+Yet, the Seshatic God also appear in monotheistic religions. For example, in Christianity, the Holy Spirit is clearly biased toward the Seshatic God and uses the same symbol, the dove, as the older fertility goddess Asherah. Archeological findings indicate that Asherah was considered a consort of El, Baal and Yahweh depending on where people lived. The god Yahweh was a warrior god that the Hebrew elite in Babylonian captivity decided to make their only god, by claiming that it was equal to the god El. When they came back to Israel, they forbade worship of Asherah and cut down the holy trees people used to visit. This happened approximately half a millennium before Jesus and was part of a general rewriting of history where the ancient fertility gods from the Bronze Age were declared heretic and buried.
+
+
