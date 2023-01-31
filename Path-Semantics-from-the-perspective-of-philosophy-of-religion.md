@@ -1,6 +1,18 @@
 Philosophy of religion is "the philosophical examination of the central themes and concepts involved in religious traditions". For more information, see [wikipedia article](https://en.wikipedia.org/wiki/Philosophy_of_religion).
 
-If somebody says "here is math equation describing God's nature", then this would very likely cause a lot of controversial debate. Religion is something that people are passionate about and conflicting views might even sometimes turn into violence. It is important to remember this when talking about Path Semantics from the perspective of philosophy of religion.
+### Foreword
+
+The application of Path Semantics to philosophy of religion is limited to the perspective where people use aesthetics of logical language design as a basis for religious reasoning. In this perspective, the central themes and concepts involved are archetypal patterns of thought that shape personal beliefs about the supernatural, personal identity and group identity.
+
+Concepts in religions such as the afterlife, free will and religious rituals are not covered.
+
+Religions often forge fake history, so the approach taken here are ideas based on archeological findings and scientific evidence, but overall, this is philosophy. This means that some freedom here is taken think creatively about this topic. If you disagree with these ideas on a fundamental religious basis, then it is not our job to explain in detail how path semanticists think about controversial ideas in a particular religion. Path semanticists are not committed to organized religious beliefs.
+
+There might be bold claims here that could offend people. That is just how this kind of research and following debates work.
+
+### Introduction
+
+If somebody says "here is math equation describing God's nature", then this would very likely cause a lot of controversial debates. Religion is something that people are passionate about and conflicting views might even sometimes turn into violence. It is important to remember this when talking about Path Semantics from the perspective of philosophy of religion.
 
 We do not want people to think that Path Semantics has the "answer" in the sense that it dictates what people ought to believe or not. It is more like "here are some interesting ideas" and followed by debates about possible relevance to human history, belief structures and doctrines, traditions and studies of ancient religions.
 
