@@ -187,6 +187,18 @@ the thoughts about the spiritual world.
 
 In general, separation from the divine and supernatural world is an important part of the perspective of religious thoughts that are biased toward the Platonic God. Without the separation, there is no desire to be reunited with the creator of the universe.
 
+#### Beliefs that the Platonic God does not include
+
+While many aspects of the Platonic God might seem familiar to mainstream monotheistic religions, there are also many aspects which are not part of the belief structure about the Platonic God:
+
+- Afterlife (heaven or hell)
+- Judgement after death
+- Angels or demons
+- Free will
+- Messianism
+
+These beliefs might have come from [Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism) and influenced later organized religions.
+
 ### Seshatic Goddess
 
 The Seshatic Goddess is often the perspective of the universe itself as a divine entity, that sacrifices itself for its children. This process of sacrifice is time. There is no separation between people and the Seshatic Goddess. At the same time, there is an ambiguity in the ethical predictions such that the sacrifice happens regardless of whether people will be good or bad. This idea comes from a mother who loves her children unconditionally.
