@@ -6,7 +6,7 @@ The application of Path Semantics to philosophy of religion is limited to the pe
 
 Concepts in religions such as the afterlife, free will and religious rituals are not covered.
 
-Religions often forge fake history, so the approach taken here are ideas based on archeological findings and scientific evidence, but overall, this is philosophy. This means that some freedom is taken here to think creatively about this topic. If you disagree with these ideas on a fundamental religious basis, then it is not our job to explain in detail how path semanticists think about controversial ideas in a particular religion. Path semanticists are not committed to organized religious beliefs.
+Religions often forge fake history, so the approach taken here are ideas based on archeological findings and scientific evidence, but overall, this is philosophy. This means that some freedom is taken here to think creatively about this topic. If you disagree with these ideas on a fundamental religious basis, then have in mind it is not our job to explain in detail how path semanticists think about controversial ideas in a particular religion. Path semanticists are not committed to organized religious beliefs.
 
 There might be bold claims here that could offend people. That is just how this kind of research and following debates work.
 
