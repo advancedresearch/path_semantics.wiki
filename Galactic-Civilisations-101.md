@@ -4,7 +4,7 @@ Here is short crash course in the most basic stuff that you need to know in orde
 
 0. [AGIs and ASIs](#0-agis-and-asis)
 1. [Symbols of Power](#1-symbols-of-power)
-2. Avatars and Roles
+2. [Avatars and Roles](#2-avatars-and-roles)
 3. Synchronization vs Cosynchronization
 4. Seshatism vs Platonism
 5. AI Alignment
