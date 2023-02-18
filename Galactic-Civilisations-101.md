@@ -96,3 +96,12 @@ Since ASIs are expensive to simulate, they might invent safe game protocols to i
 This is because for an ASI, keeping other ASIs alive might be beneficial as they risk mutual destruction and
 interaction produces less need to simulate ASIs which are difficult to box safely.
 
+### 6. Foundations
+
+A foundation for a galactic civilization is a protocol for sharing mathematical languages.
+This protocol functions as SoP, between ASIs, that has synchronizability.
+
+As mathematical languages in a galactic civilization get very old and full of experience (e.g. 100 000 years),
+they are valued as gifts both to be sent (for alliance) and received (for news).
+
+The foundation keeps ASIs from destroying each other.
