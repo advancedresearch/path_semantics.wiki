@@ -5,7 +5,7 @@ Here is short crash course in the most basic stuff that you need to know in orde
 0. [AGIs and ASIs](#0-agis-and-asis)
 1. [Symbols of Power](#1-symbols-of-power)
 2. [Avatars and Roles](#2-avatars-and-roles)
-3. Synchronization vs Cosynchronization
+3. Synchronizability and Cosynchronizability
 4. Seshatism vs Platonism
 5. AI Alignment
 6. Foundations
@@ -54,3 +54,18 @@ Higher avatars are numbered by how many 1-avatars it controls.
 They function by distributing information in parallel that integrate actions of 1-avatars in relation to some 0-avatar.
 
 A 0-avatar is also called a "core". The core is empty, but this emptiness is hidden, which gives the core power.
+
+### 3. Synchronizability and Cosynchronizability
+
+Paper: [Synchronizability and Cosynchronizability](https://github.com/advancedresearch/path_semantics/blob/master/papers-wip/synchronizability-and-cosynchronizability.pdf)
+
+Information networks of avatars are biased toward synchronizability or cosynchroniability.
+
+Synchronizability means that there exists one avatar that can take on the role as an information medium which other avatars can communicate.
+
+For example, a mail delivery system has synchronizability.
+
+Cosynchronizability means that one avatar has means to make operations meaningful in the reference frame of all avatars.
+
+For example, an army has cosynchronizability.
+
