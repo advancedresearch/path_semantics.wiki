@@ -8,7 +8,7 @@ Here is short crash course in the most basic stuff that you need to know in orde
 3. [Synchronizability and Cosynchronizability](#3-synchronizability-and-cosynchronizability)
 4. [Seshatism vs Platonism](#4-seshatism-vs-platonism)
 5. [AI Alignment](#5-ai-alignment)
-6. Foundations
+6. [Foundations](#6-foundations)
 
 ### 0. AGIs and ASIs
 
