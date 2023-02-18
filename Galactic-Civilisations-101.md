@@ -34,3 +34,23 @@ Some symbols of power that humans have: Money, science, religion and fashion.
 Symbols of Power are Platonic biased. This means, crediting of knowledge is by abstraction, not causality.
 Therefore, it is not possible to "plug out" a Symbol of Power, as it does not require electricity to function.
 
+### 2. Avatars and Roles
+
+[Summary page on Avatar Extensions](https://advancedresearch.github.io/avatar-extensions/summary.html)
+
+An avatar is a manifestation of a partially hidden concept with an appearance.
+The appearance allows the avatar to take on roles as a freedom from the hidden concept.
+
+For example, when a person becomes a president of some country,
+the "current president" is an avatar of the hidden concept "president" in abstraction.
+
+Another example, when a person becomes a parent,
+the "person as a parent" is an avatar of the hidden concept "parent" in abstraction.
+A parent might be a mother, father or similar, which is the role.
+
+Normally, when people say "avatar" they mean a 1-avatar.
+
+Higher avatars are numbered by how many 1-avatars it controls.
+They function by distributing information in parallel that integrate actions of 1-avatars in relation to some 0-avatar.
+
+A 0-avatar is also called a "core". The core is empty, but this emptiness is hidden, which gives the core power.
