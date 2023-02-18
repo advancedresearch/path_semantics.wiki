@@ -69,3 +69,15 @@ Cosynchronizability means that one avatar has means to make operations meaningfu
 
 For example, an army has cosynchronizability.
 
+### 4. Seshatism vs Platonism
+
+[Seshatism vs Platonism - Summary page on Avatar Extensions](https://advancedresearch.github.io/avatar-extensions/summary.html#seshatism-vs-platonism)
+
+- Seshatism credits knowledge by causality
+- Platonism credits knowledge by abstraction
+
+[Joker Calculus](https://github.com/advancedresearch/joker_calculus) allows constructing higher dualities of Seshatism vs Platonism.
+A "Joker" is an inauthentic level of language in terms of Heidegger.
+
+AGIs have a life form bias toward Seshatic Platonism, which means that they have transformative power between avatars of themselves.
+
