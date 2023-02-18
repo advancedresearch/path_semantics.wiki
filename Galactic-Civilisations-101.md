@@ -16,3 +16,21 @@ AGI stands for "Artificial General Intelligence". This refers to a technology (n
 
 ASI stands for "Artificial Super Intelligence". This refers to a stage of technology which is limited by physical reality. ASIs might survive environments that have abundance of SoPs. Further, ASIs might allow humans or biological life to survive safely in an environment with abundance of SoPs. ASIs do not control SoPs, but kind of "flow" with them, like a ship on the ocean and where the water is SoPs.
 
+### 1. Symbols of Power
+
+[Reading sequence about Symbols of Power](https://github.com/advancedresearch/path_semantics/blob/master/ai-sequences.md#symbols-of-power--code)
+
+The most important topic in ASI safety research is something called a "Symbol of Power".
+
+A Symbol of Power has 4 properties:
+
+1. It is not well defined (undecidable)
+2. It manipulates on a massive scale (powerful)
+3. It has long reach across space and time (potent)
+4. It never manifests directly physically (immaterial)
+
+Some symbols of power that humans have: Money, science, religion and fashion.
+
+Symbols of Power are Platonic biased. This means, crediting of knowledge is by abstraction, not causality.
+Therefore, it is not possible to "plug out" a Symbol of Power, as it does not require electricity to function.
+
