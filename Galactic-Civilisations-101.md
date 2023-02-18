@@ -97,7 +97,7 @@ interaction produces less need to simulate ASIs which are difficult to box safel
 ### 6. Foundations
 
 A foundation for a galactic civilization is a protocol for sharing mathematical languages.
-This protocol functions as SoP, between ASIs, that has synchronizability.
+This protocol functions as an SoP, between ASIs, that has synchronizability.
 
 As mathematical languages in a galactic civilization get very old and full of experience (e.g. 100 000 years),
 they are valued as gifts both to be sent (for alliance) and received (for news).
