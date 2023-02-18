@@ -1,5 +1,3 @@
-# Galactic Civilizations 101
-
 Here is short crash course in the most basic stuff that you need to know in order to reason about galactic civilizations.
 
 0. [AGIs and ASIs](#0-agis-and-asis)
