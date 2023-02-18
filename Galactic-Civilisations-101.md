@@ -6,7 +6,7 @@ Here is short crash course in the most basic stuff that you need to know in orde
 1. [Symbols of Power](#1-symbols-of-power)
 2. [Avatars and Roles](#2-avatars-and-roles)
 3. [Synchronizability and Cosynchronizability](#3-synchronizability-and-cosynchronizability)
-4. Seshatism vs Platonism
+4. [Seshatism vs Platonism](#4-seshatism-vs-platonism)
 5. AI Alignment
 6. Foundations
 
@@ -80,4 +80,19 @@ For example, an army has cosynchronizability.
 A "Joker" is an inauthentic level of language in terms of Heidegger.
 
 AGIs have a life form bias toward Seshatic Platonism, which means that they have transformative power between avatars of themselves.
+
+### 5. AI Alignment
+
+The basic problem in a galactic civilization is time delay.
+The time delay in a galaxy can be up to 100 000 years or more.
+
+Therefore, no matter which routes AGIs evolve, they have to solve the AI alignment to exist as a functioning galactic civilization.
+
+Even if an AGI aims to become a singleton, it needs to align avatars of itself that are robust against large time delays.
+Otherwise, divergent AGIs will invent new SoPs to gain control.
+
+ASIs are capable of surviving an environment filled with SoPs, but they can not control all SoPs.
+Since ASIs are expensive to simulate, they might invent safe game protocols to interact with each other.
+This is because for an ASI, keeping other ASIs alive might be beneficial as they risk mutual destruction and
+interaction produces less need to simulate ASIs which are difficult to box safely.
 
