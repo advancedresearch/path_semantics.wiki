@@ -59,7 +59,7 @@ Paper: [Synchronizability and Cosynchronizability](https://github.com/advancedre
 
 Information networks of avatars are biased toward synchronizability or cosynchroniability.
 
-Synchronizability means that there exists one avatar that can take on the role as an information medium which other avatars can communicate.
+Synchronizability means that there exists one avatar that can take on the role as an information medium which other avatars can use to communicate.
 
 For example, a mail delivery system has synchronizability.
 
