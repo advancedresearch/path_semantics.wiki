@@ -74,3 +74,19 @@ For higher categories, e.g. an `n`-category, this results in an `n+1`-groupoid.
 
 This brings categories in line with the use of `n`-groupoids as fundamental objects for higher dimensional mathematics in Homotopy Type Theory.
 
+### 5. Counter-Example of Set Theory as Foundation for Mathematics
+
+There exists a counter-example of Set Theory as foundation for mathematics in Path Semantics,
+using the notation of normal path:
+
+```
+f : bool -> bool  =>  f[true1] == true1
+```
+
+Here, `true1` is a boolean function of type `bool -> bool` which returns `true` for all inputs.
+
+The left side of the equation `f[true1]` has no model in Set Theory.
+
+One can think about this normal path as contracting unobserved values. It works fine as long there is no distinction being made between `tr : bool` and `fa : bool`, since `(tr == fa)  =>  false`. The idea of such contractions fits nicely with the homotopy interpretation of Homotopy Type Theory.
+
+In Set Theory, a model is required at every step in the proof, since there is no meta-language that allows syntactical manipulations beyond models. Since such syntactical manipulations are abundant in mathematics, it is not merely a "symbolic manipulation system" as previously believed, but an actual foundation of mathematics closer to the homotopy interpretation than sets. The consequence is that Set Theory is unsuitable as a foundation for mathematics (although an arguably useful one when there are underlying models corresponding to sets).
