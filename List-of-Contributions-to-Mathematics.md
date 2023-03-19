@@ -136,5 +136,5 @@ The more abstract a theory is, the more contractions away from the underlying co
 Since such commutative diagrams can be transposed along the diagonal,
 there is a perspective where concrete processes can be seen as abstract and vice versa.
 
-This also reflect the time-space symmetry in theoretical physics,
+This also reflects the time-space symmetry in theoretical physics,
 where a valid Feynman diagram can be transposed by changing the time with the space axis.
