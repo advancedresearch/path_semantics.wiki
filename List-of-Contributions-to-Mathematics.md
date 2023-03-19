@@ -90,3 +90,21 @@ The left side of the equation `f[true1]` has no model in Set Theory.
 One can think about this normal path as contracting unobserved values. It works fine as long there is no distinction being made between `tr : bool` and `fa : bool`, since `(tr == fa)  =>  false`. The idea of such contractions fits nicely with the homotopy interpretation of Homotopy Type Theory.
 
 In Set Theory, a model is required at every step in the proof, since there is no meta-language that allows syntactical manipulations beyond models. Since such syntactical manipulations are abundant in mathematics, it is not merely a "symbolic manipulation system" as previously believed, but an actual foundation of mathematics closer to the homotopy interpretation than sets. The consequence is that Set Theory is unsuitable as a foundation for mathematics (although an arguably useful one when there are underlying models corresponding to sets).
+
+### 6. Propositional Foundation of Time
+
+The core axiom of Path Semantics allows propositional relations to propagate across path semantical levels:
+
+```
+(a ~~ b) ⋀ (a => c) ⋀ (b => d) ⋀ (a < c) ⋀ (b < d)  =>  (c ~~ d)
+```
+
+In the domain of fundamental theoretical physics, this propagation provides a mechanism to understand time seen from a logical point of view. The qubit operator `~` and the equivalent quality operator `~~` carries propositional states in unstructured time, like General Relativity, while path semantical levels might be thought of local frames of reference with approximate Euclidean-geometric properties. With other words, a path semantical level is a "moment" in time where reasoning can take place.
+
+```
+x ~~ y  ==  (x == y) ⋀ ~x ⋀ ~y
+```
+
+This relates reasoning to physical experience of time and might help to explain why known forms of consciousness take place in integrated information processing systems, such as human brains.
+
+While this model of time does not encode clocks directly, it can also show that special synchronizing propositions might be used as logical analogues of clocks. The physical intuition about time in relativity is reflected in the logical structure.
