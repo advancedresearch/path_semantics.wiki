@@ -44,3 +44,19 @@ x^y  =>  (x^y)^z
 ```
 
 Thus, since randomness of this sort is well behaved and its meta-logical properties well defined, it provides a mathematical foundation of randomness. This foundation might not be complete, but at least it is a start.
+
+### 3. Propositional Foundation of Types
+
+Type Theory is the leading candidate for providing a formalist perspective of mathematical foundations.
+However, in Type Theory, types are judgements that are atomic, hence irreducible.
+
+In Path Semantics, a type judgement can be modeled as a proposition:
+
+```
+(a : b)  ==  (a => b) ⋀ (a < b)
+```
+
+Where `<` is path semantical order. Path Semantical order associates a natural number to path semantical propositions that describes a propositional level, where each level is an Intuitionistic Propositional Logic (IPL).
+
+Therefore, Path Semantics might be seen as even more fundamental than Type Theory. Furthermore, it uses propositions, which are generally respected in logic as valid mathematical objects.
+
