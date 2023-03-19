@@ -182,7 +182,7 @@ The reason is that the calculations might exceed the unit interval of real proba
 until all contributions from the corresponding probabilistic existential paths have been summed,
 at which point the calculations produces answers inside the unit interval.
 
-### 10. Born Rule as an Non-Deterministic Infinite Series
+### 10. Born Rule as a Non-Deterministic Infinite Series
 
 The Born rule of measurement in quantum mechanics can be replaced by a non-deterministic infinite series called "quantum propagation".
 This infinite series of quantum propagation produces the same real probabilities, while having temporary imaginary probabilities.
