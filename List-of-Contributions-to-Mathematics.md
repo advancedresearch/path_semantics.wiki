@@ -24,3 +24,23 @@ It means, `x == y` is not strong enough as it can capture variables from the env
 In the classical model of PSQ, the qubit operator `~` depends on the entire bit vector (theoretically) while the practical implementations uses a trick to work around undecidability, which works since the output bit vector is randomized. Tautological congruence, which is the same as a modified principle using tautological propositional equality, can be interpreted that two propositions have the same bit vector if and only if they can be proved to be equal without making any assumptions.
 
 Therefore, the first principle has a counter-example and hence is logically false. Also, as a consequence, First Order Logic with this principle is not suitable for modelling mathematics in general. For this reason the qubit operator in PSQ is generally not considered by path semanticists to be a predicate.
+
+### 2. Mathematical Foundation of Randomness
+
+The qubit operator `~` in Path Semantics has tautological congruence, which means that two outputs are equal only if the inputs can be shown to be equal without making any assumptions. The associated logic is Higher Order Operator Overloading Exponential Propositions (HOOO EP) which are used to extend Intuitionistic Propositional Logic (IPL). While HOOO EP can be used independently of the qubit operator `~`, it is the semantics of the qubit operator `~` itself that provides a grounding of the meaning of randomness seen through the perspective of `IPL + HOOO EP`.
+
+Tautological congruence of the qubit operator `~`:
+
+```
+~x ⋀ (x == y)^true  =>  ~y
+```
+
+HOOO EP:
+
+```
+x^y  =>  (x^y)^z
+(x => y)^c  =>  (x^c => y^c)^true
+(x ⋁ y)^c  =>  (x^c ⋁ y^c)^true
+```
+
+Thus, since randomness of this sort is well behaved and its meta-logical properties well defined, it provides a mathematical foundation of randomness. This foundation might not be complete, but at least it is a start.
