@@ -138,3 +138,34 @@ there is a perspective where concrete processes can be seen as abstract and vice
 
 This also reflects the time-space symmetry in theoretical physics,
 where a valid Feynman diagram can be transposed by changing the time with the space axis.
+
+### 8. Closed Natural Numbers
+
+The theory of natural numbers has remained unchanged for over a century,
+until work on Path Semantics questioned what it means for zero to have no predecessor.
+Could this be relaxed to mean "no unique predecessor"?
+
+Instead of treating zero as a natural number with no predecessor,
+it is possible to treat it as being preceded by every natural number,
+but in a sense where the nature of this map is different from the ordinary successor function.
+
+The Closed Natural Number theory treats zero as both the first and the last natural number:
+
+```
+1 + 1 + 1 + 1 + ... = 0
+```
+
+Hence, one can change the perspective of natural numbers to include infinite series.
+This property is why the theory is called "closed".
+
+This is an important conceptual breakthrough for reasoning about natural numbers,
+which fits the use of modular arithmetic in computer science and generating functions in combinatorics.
+Furthermore, Closed Natural Numbers can be used in cyclic cosmology.
+
+The conceptual breakthrough of natural numbers is an important contribution, although it is not entirely satisfactory.
+An fully formalized axiomatic treatment of Closed Natural Numbers is an open problem.
+The research so far, using Higher Order Operator Overlading Exponential Propositions (HOOO EP),
+suggests that infinite series might be under some assumptions,
+while the normalized form of natural numbers are under none assumptions.
+This might also help explaining the use of natural numbers to prove isomorphisms of infinite sets.
+The particular choices of traversing such infinite sets likely corresponds to some assumptions of infinite series.
