@@ -169,3 +169,15 @@ suggests that infinite series might be under some assumptions,
 while the normalized form of natural numbers are under none assumptions.
 This might also help explaining the use of natural numbers to prove isomorphisms of infinite sets.
 The particular choices of traversing such infinite sets likely corresponds to some assumptions of infinite series.
+
+### 9. Probabilistic Inference of Functions With Finite Types
+
+Probabilistic paths in Path Semantics provides a mechanism to calculate the relationship between parameterized probabilities of known sub-types of input versus the parameterized probability of some output sub-type. This calculation takes place in correspondence with a computational oracle that gives probabilistic existential paths. For finite types, this oracle can be made decidable.
+
+<img width="844" alt="Screenshot 2023-03-19 at 23 34 06" src="https://user-images.githubusercontent.com/1743862/226213956-f938751d-7231-47ea-85ef-22158771207f.png">
+
+Although probabilistic paths are defined and have so far produced correct answers,
+they are not entirely understood.
+The reason is that the calculations might exceed the unit interval of real probabilities temporarily,
+until all contributions from the corresponding probabilistic existential paths have been summed,
+at which point the calculations produces answers inside the unit interval.
