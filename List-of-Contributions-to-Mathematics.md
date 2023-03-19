@@ -108,3 +108,33 @@ x ~~ y  ==  (x == y) ⋀ ~x ⋀ ~y
 This relates reasoning to physical experience of time and might help to explain why known forms of consciousness take place in integrated information processing systems, such as human brains.
 
 While this model of time does not encode clocks directly, it can also show that special synchronizing propositions might be used as logical analogues of clocks. The physical intuition about time in relativity is reflected in the logical structure.
+
+### 7. Normal Paths as Mechanism for Orthogonal Concrete/Abstract Dimensions
+
+A computation might be thought of as following a series of instructions to produce an output from some given input.
+When computation happens over time, as in a one-dimensional setting, it can be thought of as a "concrete" process.
+
+Path Semantics provides a perspective of a corresponding abstract dimension:
+
+```
+        len x len
+       o ------> o
+       |         |
+       |         |
+concat |         | add
+       v         v
+       o ------> o
+           len
+
+concat[len] == add
+```
+
+The left side might be thought of as a concrete computation taking place in time,
+while the right side might be thought of as an abstract projection of this computation.
+The more abstract a theory is, the more contractions away from the underlying concrete computation.
+
+Since such commutative diagrams can be transposed along the diagonal,
+there is a perspective where concrete processes can be seen as abstract and vice versa.
+
+This also reflect the time-space symmetry in theoretical physics,
+where a valid Feynman diagram can be transposed by changing the time with the space axis.
