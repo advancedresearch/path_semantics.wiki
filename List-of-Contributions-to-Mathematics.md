@@ -60,3 +60,17 @@ Where `<` is path semantical order. Path Semantical order associates a natural n
 
 Therefore, Path Semantics might be seen as even more fundamental than Type Theory. Furthermore, it uses propositions, which are generally respected in logic as valid mathematical objects.
 
+### 4. Category Realizable Groupoids
+
+The imaginary inverse operator `inv` in Path Semantics can be thought of as an opposite category functor that lifts a category into a groupoid. This operator `inv` is imaginary because it follows the law of composition as if there was a solution for any morphism.
+
+```
+f . inv(f)  ==  id
+inv(f) . f  ==  id
+```
+
+A solution of e.g. `inv(f) == g` is a 2-morphism.
+For higher categories, e.g. an `n`-category, this results in an `n+1`-groupoid.
+
+This brings categories in line with the use of `n`-groupoids as fundamental objects for higher dimensional mathematics in Homotopy Type Theory.
+
