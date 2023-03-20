@@ -239,3 +239,25 @@ f[g1 -> g2][g3 -> g4] == h
 ```
 
 Normal paths formalizes the practice of diagram chasing in Category Theory using a notation that is readable and computer keyboard friendly.
+
+### 12. De Morgan's Laws in the Notation of Normal Paths
+
+De Morgan's Laws are among the most important laws in Boolean algebra:
+
+```
+not(and(x, y)) == or(not(x), not(y))
+not(or(x, y)) = and(not(x), not(y))
+```
+
+In Path Semantics, these equations can be viewed in a more useful form:
+
+```
+and[not] == or
+or[not] == and
+```
+
+Here, the `[not]` notation generates a symmetric normal path.
+There is a corresponding symmetric normal path for every Boolean function,
+so `[not]` can be thought of as a structure preserving functor.
+
+Symmetric normal paths in Path Semantics produce deeper insights into the importance of De Morgan's laws.
