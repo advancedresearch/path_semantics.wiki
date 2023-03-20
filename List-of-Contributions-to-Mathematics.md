@@ -287,7 +287,7 @@ p(a, q'(b))     q'(b) : p       =>      p(a) = {q'(_)} ∈ q'(b)
 
 In Avatar Logic, when `b` has a role `p`, written `b : p`, the proposition `p(a, b)` might be thought of as a map `p(a) = b`.
 However, since the role of `b` is implicitly known from the context, one can simply write `(a, b)`.
-This put Avatar Logic on a firm basis of Graph Theory.
+This puts Avatar Logic on a firm basis of Graph Theory.
 
 However, Avatar Logic also extends Graph Theory with avatars, hence the name.
 When the 1-avatar `q'(b)` has the role `p`, written `q'(b) : p`,
@@ -297,7 +297,7 @@ It is common to write this relation as `p(a) => q'(b)` where `=>` is a "has" rel
 Avatar Logic is more suitable than First Order Logic for higher dimensional mathematics
 and provides a mechanism to have multiple dimensions of evaluation.
 It is formalized in Zermelo-Fraenkel Set Theory and can model advanced mathematical theories like Chu spaces.
-The avatars makes it possible to perform partial inequality matching in rules,
+The avatars make it possible to perform partial inequality matching in rules,
 that leverages the work on symbolic distinction i foundational Path Semantics.
 Data in Avatar Logic can be exported as graphs and used to provide a type system for graph databases.
 There are fewer symbols needed to model relations in Avatar Logic,
