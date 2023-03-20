@@ -362,7 +362,7 @@ Hence, a new "Seshatism" was formulated, to balance out Platonism in a positive 
 - In Seshatism, knowledge is credited by causality
 - In Platonism, knowledge is credited by abstraction
 
-The form of abstract corruptions happens when knowledge is in-proportionally credited by abstraction,
+This form of abstract corruption happens when knowledge is in-proportionally credited by abstraction,
 which historically has favored male authors and enforced a patriarchy cultural view of the very history that buried the lost knowledge.
 By comparing sources over the past 4000 years, a suggestion was made about existence of Seshatic-Platonic cycles,
 which alternates the mainstream language bias in human culture.
