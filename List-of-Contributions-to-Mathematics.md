@@ -261,3 +261,47 @@ There is a corresponding symmetric normal path for every Boolean function,
 so `[not]` can be thought of as a structure preserving functor.
 
 Symmetric normal paths in Path Semantics produce deeper insights into the importance of De Morgan's laws.
+
+### 13. Avatar Logic for High Dimensional Mathematics
+
+First Order Logic is generally considered in mathematics to be a universal language for theorem proving.
+Unfortunately, Path Semantics produces a counter-example through the qubit operator `~`.
+However, the extended mathematical universe of maps with tautological congruence is not the only limitation of First Order Logic.
+
+First Order Logic focuses on predicates, which might be thought of unconstrained binary relations (over Cartesian products).
+Predicates in First Order Logic have several properties that makes them unsuitable for high dimensional mathematics:
+
+1. High combinatorial complexity
+2. Lack of multi-dimensional abstraction for inference rules
+3. No well defined notion of equality for uniqueness proofs
+4. No inequality matching on inference rules for symbolic distinction
+5. Manual encoding of functions
+
+These properties are fixed by introducing a new logic that provides an alternative to First Order Logic.
+This new logic is called "Avatar Logic" and has the following two axioms:
+
+```
+p(a, b)         b : p           =>      p(a) = b
+p(a, q'(b))     q'(b) : p       =>      p(a) = {q'(_)} ∈ q'(b)
+```
+
+In Avatar Logic, when `b` has a role `p`, written `b : p`, the proposition `p(a, b)` might be thought of as a map `p(a) = b`.
+However, since the role of `b` is implicitly known from the context, one can simply write `(a, b)`.
+This put Avatar Logic on a firm basis of Graph Theory.
+
+However, Avatar Logic also extends Graph Theory with avatars, hence the name.
+When the 1-avatar `q'(b)` has the role `p`, written `q'(b) : p`,
+the proposition `p(a, q'(b))` might be thought of as a set containing avatars of `q'`.
+It is common to write this relation as `p(a) => q'(b)` where `=>` is a "has" relation.
+
+Avatar Logic is more suitable than First Order Logic for higher dimensional mathematics
+and provides a mechanism to have multiple dimensions of evaluation.
+It is formalized in Zermelo-Fraenkel Set Theory and can model advanced mathematical theories like Chu spaces.
+The avatars makes it possible to perform partial inequality matching in rules,
+that leverages the work on symbolic distinction i foundational Path Semantics.
+Data in Avatar Logic can be exported as graphs and used to provide a type system for graph databases.
+There are fewer symbols needed to model relations in Avatar Logic,
+which produces less computational waste and requires less memory.
+Furthermore, inference rules can be written that generalize over multiple dimensions of evaluation,
+such as using one rule to define both value and type relations.
+
