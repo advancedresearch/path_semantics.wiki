@@ -246,7 +246,7 @@ De Morgan's Laws are among the most important laws in Boolean algebra:
 
 ```
 not(and(x, y)) == or(not(x), not(y))
-not(or(x, y)) = and(not(x), not(y))
+not(or(x, y)) == and(not(x), not(y))
 ```
 
 In Path Semantics, these equations can be viewed in a more useful form:
