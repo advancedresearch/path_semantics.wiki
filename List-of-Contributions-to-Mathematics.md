@@ -307,3 +307,36 @@ which produces less computational waste and requires less memory.
 Furthermore, inference rules can be written that generalize over multiple dimensions of evaluation,
 such as using one rule to define both value and type relations.
 
+### 14. Inside/Outside Theories and Maximally Mathematical Languages
+
+Gödel's work on the Incompleteness Theorems started modern investigations into limitations of formal theories in mathematics.
+Among one of the insights was that a formal theory can not be both complete and consistent while claiming to be maximally mathematical, as this would contain Robinson arithmetic Q (think about this as a slightly weaker Peano arithmetic with addition and multiplication).
+
+Written in grammar form, the properties of a maximally mathematical language after Gödel were known as:
+
+```
+consistency|completeness
+```
+
+However, this property is not the only known property of maximally mathematical languages.
+
+By combining review of the cumulative work in philosophy as Kent Palmer's Schema Theory (Ph.D.),
+with a new formulation of underlying principles of mathematical language bias creating a distinction between Inside and Outside theories,
+the grammar of maximally mathematical languages was extended to:
+
+```
+verification|validation coherence
+consistency|completeness coherence|clarity
+```
+
+The distinction between Inside/Outside theories allowed deriving this grammar,
+by checking the models in Classical Propositional Logic.
+
+- An Inside Theory is a mathematical language that models external objects as unknowns
+- An Outside Theory is a mathematical language with at least one symbol which does not refer to its theory
+
+This unification of maximally mathematical languages,
+allows mathematical languages to form larger and more varied forms of language biases than commonly considered as mathematics.
+As the Inside/Outside distinction was used to unify these properties,
+it was argued by Kent Palmer that Inside and Outside theories as a whole, called Nilsen theories (after Sven Nilsen),
+is the highest known categorization of mathematical languages.
