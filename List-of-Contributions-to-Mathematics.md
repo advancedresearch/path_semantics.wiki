@@ -193,3 +193,49 @@ Therefore, there is no need to interpret measurements in quantum mechanics as sp
 Instead, they might be interpreted as complex probabilities with a zero imaginary component that emerges in the classical limit.
 At scales where quantum behavior is significant, semi-classical states might be thought of as finite random walks
 on the cover of quantum propagation.
+
+### 11. Normal Paths as Analogue of Complex Numbers for Category Theory
+
+A complex number consists of a real component and an imaginary component.
+Most people confuse the imaginary component with the concept of complex numbers.
+However, the reason complex numbers are useful, is not only because of imaginary numbers,
+but due to the harmony between real and imaginary numbers as one structure: The complex number.
+
+A total normal path is defined as a composition of 3 maps where 1 map uses the imaginary inverse `inv`:
+
+```
+f[g1 -> g2]  ==  g2 . f . inv(g1)
+```
+
+Just like with complex numbers, the reason normal paths are useful, is not only due to the imaginary inverse,
+but due to the harmony between ordinary composition and composition with the imaginary inverse.
+
+In Category Theory, a normal path corresponds to a commutative square.
+Composition of normal paths corresponds to diagram chasing:
+
+```
+          g1        g3
+      o ------> o ------> o
+      |         |         |
+  f   |       x |         |  h
+      v   g2    v   g4    v
+      o ------> o ------> o
+
+f[g1 -> g2][g3 -> g4] == h
+```
+
+In this diagram, the properties of the imaginary inverse makes the center down-pointing map `x` not requiring any solution.
+This means, one can draw the diagram without the `x`:
+
+```
+          g1        g3
+      o ------> o ------> o
+      |                   |
+  f   |                   |  h
+      v   g2        g4    v
+      o ------> o ------> o
+
+f[g1 -> g2][g3 -> g4] == h
+```
+
+Normal paths formalizes the practice of diagram chasing in Category Theory using a notation that is readable and computer keyboard friendly.
