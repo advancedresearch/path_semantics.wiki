@@ -347,7 +347,7 @@ Daniel Fischer argued that people knew since Plato and likely further back to an
 that writing can lead to a form of abstract corruption that corresponds to some sort of Platonic bias.
 This is known as the "Anti-Thoth Argument" based on Plato's writings about Thoth (an ancient Egyptian god who were credited for inventing writing).
 
-Since the core of Path Semantics model semantics of symbols,
+Since the core axiom of Path Semantics models semantics of symbols,
 it was suggested that it could provide some insights into this form of language bias.
 By careful investigation of the core axiom of Path Semantics to look for this bias,
 it was found that there is indeed a hidden asymmetry of bias.
