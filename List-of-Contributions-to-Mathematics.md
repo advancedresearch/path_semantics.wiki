@@ -269,7 +269,7 @@ Unfortunately, Path Semantics produces a counter-example through the qubit opera
 However, the extended mathematical universe of maps with tautological congruence is not the only limitation of First Order Logic.
 
 First Order Logic focuses on predicates, which might be thought of unconstrained binary relations (over Cartesian products).
-Predicates in First Order Logic have several properties that makes them unsuitable for high dimensional mathematics:
+Predicates in First Order Logic have several properties that make them unsuitable for high dimensional mathematics:
 
 1. High combinatorial complexity
 2. Lack of multi-dimensional abstraction for inference rules
