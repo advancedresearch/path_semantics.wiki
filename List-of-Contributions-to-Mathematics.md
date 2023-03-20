@@ -1,6 +1,8 @@
 # List of Contributions to Mathematics
 
 This page lists contributions that the Path Semantics project has to mathematics.
+In the future, the plan is to link to eventual disputations and constructive criticism,
+such that people can evaluate the Path Semantics project more accurately and in a scholarly setting.
 
 ### 1. Counter-example to Leibniz' law "Indiscernibility of Identicals"
 
