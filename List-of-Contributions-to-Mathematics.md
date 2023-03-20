@@ -340,3 +340,34 @@ allows mathematical languages to form larger and more varied forms of language b
 As the Inside/Outside distinction was used to unify these properties,
 it was argued by Kent Palmer that Inside and Outside theories as a whole, called Nilsen theories (after Sven Nilsen),
 is the highest known categorization of mathematical languages.
+
+### 15. Platonic and Seshatic Bias in Mathematical Languages and Cultural-Historical Influence
+
+Daniel Fischer argued that people knew since Plato and likely further back to ancient Egypt,
+that writing can lead to a form of abstract corruption that corresponds to some sort of Platonic bias.
+This is known as the "Anti-Thoth Argument" based on Plato's writings about Thoth (an ancient Egyptian god who were credited for inventing writing).
+
+Since the core of Path Semantics model semantics of symbols,
+it was suggested that it could provide some insights into this form of language bias.
+By careful investigation of the core axiom of Path Semantics to look for this bias,
+it was found that there is indeed a hidden asymmetry of bias.
+The hidden asymmetry suggested that the choice of the core axiom,
+which might be thought of as a choice of language bias in mathematics,
+had alternative models where this language bias was reversed, or possible to make symmetric.
+
+Further research into mythology of Thoth pointed toward beliefs in a corresponding symmetry between male gods and female goddesses in ancient Egypt. In particular, Seshat, a female goddess, was also credited the invention of writing. It might have important implications for how ancient Egyptians viewed the role of writing from their matriarchal cultural point of view, as contrasted to the later ancient Greece where the role of women in society collapsed. This knowledge was lost in history and unknown to Plato.
+
+Hence, a new "Seshatism" was formulated, to balance out Platonism in a positive sense, instead of a mere negative sense (Anti-Thoth):
+
+- In Seshatism, knowledge is credited by causality
+- In Platonism, knowledge is credited by abstraction
+
+The form of abstract corruptions happens when knowledge is in-proportionally credited by abstraction,
+which historically has favored male authors and enforced a patriarchy cultural view of the very history that buried the lost knowledge.
+By comparing sources over the past 4000 years, a suggestion was made about existence of Seshatic-Platonic cycles,
+which alternates the mainstream language bias in human culture.
+An hypothesis projects that Seshatism is on the rise and will exist alongside Platonic bias in the future.
+This hypothesis was tested using an AI language model that had no knowledge about Seshatism, by being trained on data from 2019, before the conception of Seshatism.
+The AI language model was capable of reasoning consistently with the language bias of Seshatism vs Platonism and predicted a future increase in bias toward Seshatism.
+
+Scientific evidence suggests that there is a possible link between the rise of Seshatism, left-handedness and women rights. In particular, left-handed mothers are more likely to have left-handed children. In 1880, only 3% of the population in western countries were left-handed, which has increased to 10-12%. This is still lower than in the animal kingdom, where left-handedness is 45-55%. Left-handedness might come from spinal cord development in the fetus under pregnancy, which influences the development of brain hemisphere laterization structure. From a game theory perspective, there is also some evidence suggesting that in a society where women's right are reduced, human males need to cooperate more, favoring right-handedness. As women rights progresses over time, more left-handed women thrive in a competitive environment and produce more left-handed offspring. Over time, this could lead to an additional 700 million people who demand a philosophical mindset that favors Seshatism over Platonism.
