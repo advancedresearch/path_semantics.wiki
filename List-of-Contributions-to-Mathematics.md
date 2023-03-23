@@ -32,8 +32,9 @@ To properly express "numerical sameness", as in provable from none assumptions:
 
 Yet, since this undermines actual "numerical sameness" stronger than tautological equality,
 as this tautological equality can be assumed,
-there is no way to determine that two substances have the same properties,
-as in Leibniz' original intention of stating this principle.
+there is no way to determine that two same substances have the same properties,
+as in Leibniz' original intention of stating this principle,
+since one can just assume the two substances are the same to get the same properties.
 
 In the functional programming model in Prop, there is an axiom:
 
