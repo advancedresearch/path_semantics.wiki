@@ -14,14 +14,10 @@ This counter-example is relative to the theory of Path Semantics.
 Leibniz' "Indiscernibility of Identicals" is generally considered as an a priori logical truth.
 
 ```
-∀ x, y { (x == y) => ∀ F { F(x) == F(y) } }
-```
-
-In the original formulation, the symbol `=` represents "numerical sameness" and `<->` a biconditional:
-
-```
 ∀ x, y { (x = y) => ∀ F { F(x) <-> F(y) } }
 ```
+
+The symbol `=` represents "numerical sameness" and `<->` a biconditional:
 
 The problem is that in logical languages `x = y` is a proposition, which might depend on context.
 Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
@@ -38,6 +34,14 @@ Yet, since this undermines actual "numerical sameness" stronger than tautologica
 as this tautological equality can be assumed,
 there is no way to determine that two substances have the same properties,
 as in Leibniz' original intention of stating this principle.
+
+In the functional programming model in Prop, there is an axiom:
+
+```
+∀ x, y { (x == y) => ∀ F { F(x) == F(y) } }
+```
+
+However, this axiom does not cover the qubit operator `~` in path semantics, which is not considered a function, in the traditional sense.
 
 In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
