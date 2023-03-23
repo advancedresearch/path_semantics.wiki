@@ -24,7 +24,7 @@ In the original formulation, the symbol `=` represents "numerical sameness" and 
 The problem is that in logical languages `x = y` is a proposition, which might depend on context.
 Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
 The reason soundness is violated, is that either `x = y` means symbolic indistinction (which is considered unsound extension in Path Semantics), or `x = y` is some weaker statement about sameness that undermines the principle.
-It is only safe to reason using symbolic distinction in logic, but not symbolic indistinction.
+It is only safe to reason using symbolic distinction in Path Semantics, but symbolic indistinction is unsafe.
 
 To properly express "numerical sameness", as in provable from none assumptions:
 
