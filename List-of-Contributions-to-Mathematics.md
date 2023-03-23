@@ -15,7 +15,16 @@ Leibniz' "Indiscernibility of Identicals" is generally considered as an a priori
 ∀ x, y { (x == y) => ∀ F { F(x) == F(y) } }
 ```
 
-However, in the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
+In the original formulation, the symbol `=` represents "numerical sameness" and `<->` a biconditional:
+
+```
+∀ x, y { (x = y) => ∀ F { F(x) <-> F(y) } }
+```
+
+The problem is that in logical languages `x = y` is a proposition, which depends on context.
+Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
+
+In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
 ```
 ∀ x, y { (x == y)^true => (~x == ~y) }
