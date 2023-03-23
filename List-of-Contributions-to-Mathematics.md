@@ -23,8 +23,7 @@ In the original formulation, the symbol `=` represents "numerical sameness" and 
 
 The problem is that in logical languages `x = y` is a proposition, which might depend on context.
 Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
-The reason soundness is violated, is that either `x = y` means symbolic indistinction,
-which is unsound assuming `¬(x <-> y)`, or `x = y` is some weaker statement about sameness.
+The reason soundness is violated, is that either `x = y` means symbolic indistinction (which is unsound assuming `¬(x <-> y)`), or `x = y` is some weaker statement about sameness that undermines the principle.
 It is only safe to reason using symbolic distinction in logic, but not symbolic indistinction.
 
 To properly express "numerical sameness", as in provable from none assumptions:
@@ -32,6 +31,9 @@ To properly express "numerical sameness", as in provable from none assumptions:
 ```
 ∀ x, y { (x = y)^true => ∀ F { F(x) <-> F(y) } }
 ```
+
+Yet, since this undermines actual "numerical sameness" stronger than tautological equality,
+there is no way to determine that two substances have the same properties, as in Leibniz' original intention of stating this principle.
 
 In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
