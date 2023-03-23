@@ -21,8 +21,17 @@ In the original formulation, the symbol `=` represents "numerical sameness" and 
 ∀ x, y { (x = y) => ∀ F { F(x) <-> F(y) } }
 ```
 
-The problem is that in logical languages `x = y` is a proposition, which depends on context.
+The problem is that in logical languages `x = y` is a proposition, which might depend on context.
 Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
+The reason soundness is violated, is that either `x = y` means symbolic indistinction,
+which is unsound assuming `¬(x <-> y)`, or `x = y` is some weaker statement about sameness.
+It is only safe to reason using symbolic distinction in logic, but not symbolic indistinction.
+
+To properly express "numerical sameness", as in provable from none assumptions:
+
+```
+∀ x, y { (x = y)^true => ∀ F { F(x) <-> F(y) } }
+```
 
 In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
