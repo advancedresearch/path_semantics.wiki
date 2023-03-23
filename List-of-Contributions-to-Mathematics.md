@@ -35,6 +35,8 @@ as this tautological equality can be assumed,
 there is no way to determine that two same substances have the same properties,
 as in Leibniz' original intention of stating this principle,
 since one can just assume the two substances are the same to get the same properties.
+Any stronger statement capable of determining whether an assumption is being made,
+or whether it is tautological, can be used as a property that differs the two substances assumed to be the same.
 
 In the functional programming model in Prop, there is an axiom:
 
