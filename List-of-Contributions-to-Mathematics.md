@@ -9,6 +9,8 @@ such that people can evaluate the Path Semantics project more accurately and in 
 See entry about Leibniz' law on [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/identity-indiscernible/).
 The [wikipedia](https://en.wikipedia.org/wiki/Identity_of_indiscernibles) article is also informative.
 
+This counter-example is relative to the theory of Path Semantics.
+
 Leibniz' "Indiscernibility of Identicals" is generally considered as an a priori logical truth.
 
 ```
