@@ -1,6 +1,6 @@
 # Anti-Gaslighting Path Semantics
 
-A common internet argument is known as [gaslighting](https://en.wikipedia.org/wiki/Gaslighting).
+A common internet argument by trolls is known as [gaslighting](https://en.wikipedia.org/wiki/Gaslighting).
 It is a form of emotional abuse where trolls try to distort the mental reality around other people.
 
 There are people who try to "figure out" whether Sven Nilsen is a crackpot online.
