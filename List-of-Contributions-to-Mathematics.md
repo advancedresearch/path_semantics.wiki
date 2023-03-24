@@ -6,6 +6,8 @@ such that people can evaluate the Path Semantics project more accurately and in 
 
 ### 1. Counter-example to Leibniz' law "Indiscernibility of Identicals"
 
+[Paper](https://github.com/advancedresearch/path_semantics/blob/master/papers-wip2/counter-example-to-leibniz-first-principle.pdf)
+
 See entry about Leibniz' law on [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/identity-indiscernible/).
 The [wikipedia](https://en.wikipedia.org/wiki/Identity_of_indiscernibles) article is also informative.
 
@@ -17,26 +19,11 @@ Leibniz' "Indiscernibility of Identicals" is generally considered as an a priori
 ∀ x, y { (x = y) => ∀ F { F(x) <-> F(y) } }
 ```
 
-The symbol `=` represents "numerical sameness" and `<->` a biconditional:
+The symbol `=` represents "numerical sameness" and `<->` a biconditional.
 
-The problem is that in logical languages `x = y` is a proposition, which might depend on context.
-Since this can be assumed without having actual "numerical sameness", this violates soundness of logical reasoning.
-The reason soundness is violated, is that either `x = y` means symbolic indistinction (which is considered unsound extension in Path Semantics), or `x = y` is some weaker statement about sameness that undermines the principle.
-It is only safe to reason using symbolic distinction in Path Semantics, but symbolic indistinction is unsafe.
-
-To properly express "numerical sameness", as in provable from none assumptions:
-
-```
-∀ x, y { (x = y)^true => ∀ F { F(x) <-> F(y) } }
-```
-
-Yet, since this undermines actual "numerical sameness" stronger than tautological equality,
-as this tautological equality can be assumed,
-there is no way to determine that two same substances have the same properties,
-as in Leibniz' original intention of stating this principle,
-since one can just assume the two substances are the same to get the same properties.
-Any stronger statement capable of determining whether an assumption is being made,
-or whether it is tautological, can be used as a property that differs the two substances assumed to be the same.
+This principle does not hold in Path Semantics, because the theory of Path Semantics does not allow symbolic indistinction.
+With other words, it is impossible to prove that `x` and `y` are completely identical,
+since introducing a such operator would violate tautological propositional equality `(x == y)^true` over symbolic distinction.
 
 In the functional programming model in Prop, there is an axiom:
 
@@ -45,7 +32,7 @@ In the functional programming model in Prop, there is an axiom:
 ```
 
 However, this axiom does not cover the qubit operator `~` in path semantics, which is not considered a function, in the traditional sense.
-Similarly, in the original Leinbiz' principle, it is common to assume this holds for predicates. However, Leibniz lived over hundred years before Pierce and Frege, so the logical notation had not yet been developed.
+Similarly, in the original Leinbiz' principle, it is common to assume this holds for predicates. However, Leibniz lived over hundred years before Pierce and Frege, so the logical notation had not yet been developed in his time.
 
 In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
@@ -57,7 +44,7 @@ It means, `x == y` is not strong enough as it can capture variables from the env
 
 In the classical model of PSQ, the qubit operator `~` depends on the entire bit vector (theoretically) while the practical implementations uses a trick to work around undecidability, which works since the output bit vector is randomized. Tautological congruence, which is the same as a modified principle using tautological propositional equality, can be interpreted that two propositions have the same bit vector if and only if they can be proved to be equal without making any assumptions.
 
-Therefore, the first principle has a counter-example and hence is logically false. Also, as a consequence, First Order Logic with this principle is not suitable for modelling mathematics in general. For this reason the qubit operator in PSQ is generally not considered by path semanticists to be a predicate.
+Therefore, the first principle has a counter-example and hence is logically false in Path Semantics. The reason is that Path Semantics is a theory where symbolic distinct objects might be treated as identical up to a certain strength of equality. If one is allowed to express "actual identity", or symbolic indistinction, then this would be unsound.
 
 ### 2. Mathematical Foundation of Randomness
 
