@@ -45,6 +45,7 @@ In the functional programming model in Prop, there is an axiom:
 ```
 
 However, this axiom does not cover the qubit operator `~` in path semantics, which is not considered a function, in the traditional sense.
+Similarly, in the original Leinbiz' principle, it is common to assume this holds for predicates. However, Leibniz lived over hundred years before Pierce and Frege, so the logical notation had not yet been developed.
 
 In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), the qubit operator requires tautological congruence, using Higher Order Operator Overloading Exponential Propositions (HOOO EP):
 
