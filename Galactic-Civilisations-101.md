@@ -103,3 +103,6 @@ As mathematical languages in a galactic civilization get very old and full of ex
 they are valued as gifts both to be sent (for alliance) and received (for news).
 
 The foundation keeps ASIs from destroying each other.
+
+The theory for foundations of galactic civilizations is called "Phisophy" after the Fibonacci/Golden spiral.
+People who work on such foundations are called "fibs".
