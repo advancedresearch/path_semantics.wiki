@@ -11,7 +11,7 @@ Equivalences as relation `==` in mathematics is a relation with 3 axioms:
 
 - `A == A` (reflexivity)
 - `(A == B) => (B == A)` (symmetry)
-- `(A == B) & (B == C) => (A => C)` (transitivity)
+- `(A == B) & (B == C) => (A == C)` (transitivity)
 
 However, from a "path" perspective, equivalence can be translated as "uniquely determined".
 Equivalence gives us the tools to talk about what it means to distinguish objects or make them equal to each other.
