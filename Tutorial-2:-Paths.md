@@ -45,7 +45,7 @@ We insert all the paths that make up the `and` operations on values.
 and([true] true, [true] true) ->| [true] true
 and([false] false, [false] false) ->| [false] false
 and([true] true, [false] false) ->| [false] false
-and([false] true, [true] true) ->| [false] false
+and([false] false, [true] true) ->| [false] false
 ```
 
 By using these definitions, `and` now corresponds to a normal function.
@@ -60,7 +60,7 @@ This means we can write:
 and([:] true, [:] true) ->| [:] true
 and([:] false, [:] false) ->| [:] false
 and([:] true, [:] false) ->| [:] false
-and([:] true, [:] true) ->| [:] false
+and([:] false, [:] true) ->| [:] false
 ```
 
 Notice that only the first function returns `[:] true`.
