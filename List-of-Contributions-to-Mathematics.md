@@ -40,7 +40,7 @@ In the constructive model of Path Semantical Quantum Propositional Logic (PSQ), 
 ∀ x, y { (x == y)^true => (~x == ~y) }
 ```
 
-It means, `x == y` is not strong enough as it can capture variables from the environment, as propositional equality in constructive logic consists of two maps `x => y` and `y => x`, which are lambdas. On the other hand, `(x == y)^true` are two function pointers `x -> y` and `y -> x`, also written `x^y` and `y^x`. Function pointers can not capture variables from the environment, so they provide stronger mechanisms to express tautological propositional equality.
+It means, `x == y` is not strong enough as it can capture variables from the environment, as propositional equality in constructive logic consists of two maps `x => y` and `y => x`, which are lambdas. On the other hand, `(x == y)^true` are two function pointers `x -> y` and `y -> x`, also written `y^x` and `x^y`. Function pointers can not capture variables from the environment, so they provide stronger mechanisms to express tautological propositional equality.
 
 In the classical model of PSQ, the qubit operator `~` depends on the entire bit vector (theoretically) while the practical implementations uses a trick to work around undecidability, which works since the output bit vector is randomized. Tautological congruence, which is the same as a modified principle using tautological propositional equality, can be interpreted that two propositions have the same bit vector if and only if they can be proved to be equal without making any assumptions.
 
